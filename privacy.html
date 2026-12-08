@@ -23,6 +23,7 @@
   .lang-btn { border: 1px solid #3b82f6; background: transparent; color: #3b82f6; border-radius: 999px;
     padding: 4px 12px; font-size: .82rem; cursor: pointer; }
   .lang-btn.active { background: #3b82f6; color: #fff; }
+  .lang-select { border: 1px solid #3b82f6; color: #3b82f6; background: transparent; border-radius: 999px; padding: 4px 10px; font-size: .9rem; margin-left: auto; }
   .note { background: rgba(234,179,8,.12); border: 1px solid rgba(234,179,8,.4); border-radius: 10px; padding: 10px 14px; font-size: .88rem; }
   .muted { color: #8e8e93; font-size: .85rem; }
   [data-lang] { display: none; }
@@ -34,11 +35,42 @@
 <body>
 <header><div class="wrap">
   <span style="font-weight:700; margin-right:auto;">매쓰마스터 · MathMaster</span>
-  <button class="lang-btn active" data-set="ko">한국어</button>
-  <button class="lang-btn" data-set="en">English</button>
-  <button class="lang-btn" data-set="ja">日本語</button>
-  <button class="lang-btn" data-set="zh">简体中文</button>
-  <button class="lang-btn" data-set="hi">हिन्दी</button>
+  <select id="lang" class="lang-select" aria-label="Language">
+    <option value="ko">한국어</option>
+    <option value="en">English</option>
+    <option value="ja">日本語</option>
+    <option value="zh">简体中文</option>
+    <option value="zh-Hant">繁體中文</option>
+    <option value="hi">हिन्दी</option>
+    <option value="ar">العربية</option>
+    <option value="ca">Català</option>
+    <option value="cs">Čeština</option>
+    <option value="da">Dansk</option>
+    <option value="de">Deutsch</option>
+    <option value="el">Ελληνικά</option>
+    <option value="es">Español</option>
+    <option value="fi">Suomi</option>
+    <option value="fr">Français</option>
+    <option value="he">עברית</option>
+    <option value="hr">Hrvatski</option>
+    <option value="hu">Magyar</option>
+    <option value="id">Bahasa Indonesia</option>
+    <option value="it">Italiano</option>
+    <option value="ms">Bahasa Melayu</option>
+    <option value="nb">Norsk</option>
+    <option value="nl">Nederlands</option>
+    <option value="pl">Polski</option>
+    <option value="pt-BR">Português (Brasil)</option>
+    <option value="pt-PT">Português (Portugal)</option>
+    <option value="ro">Română</option>
+    <option value="ru">Русский</option>
+    <option value="sk">Slovenčina</option>
+    <option value="sv">Svenska</option>
+    <option value="th">ไทย</option>
+    <option value="tr">Türkçe</option>
+    <option value="uk">Українська</option>
+    <option value="vi">Tiếng Việt</option>
+  </select>
 </div></header>
 
 <div class="wrap">
@@ -235,14 +267,1192 @@
 </div>
 </div>
 
+<!-- zh-Hant -->
+<div data-lang="zh-Hant">
+  <h1>隱私權政策</h1>
+  <p class="muted">本文為翻譯版本；如有歧異，以韓文版本為準。</p>
+  <p class="muted">施行日期：2026-08-15 · 最後修訂：2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.)（以下稱「公司」）遵守韓國《個人資訊保護法》（Personal Information Protection Act）等相關法令，並制定及公開以下隱私權政策。本政策適用於行動應用程式「MathMaster」（以下稱「本服務」）。</p>
+  <h2>1. 蒐集之個人資料項目及蒐集方式</h2>
+  <table>
+    <tr><th>類別</th><th>項目</th><th>方式</th></tr>
+    <tr><td>必要</td><td>使用者輸入之題目、解答圖片及文字</td><td>直接輸入（拍攝／相簿／文字）</td></tr>
+    <tr><td>選擇</td><td>解答講評語音（於裝置內轉換為文字，原始語音不傳送至伺服器）</td><td>直接錄音</td></tr>
+    <tr><td>帳號</td><td>驗證識別碼（UID）、電子郵件、顯示名稱</td><td>Apple／Google 登入</td></tr>
+    <tr><td>自動</td><td>使用紀錄（請求識別碼、級別、時間）、點數／使用量、應用程式完整性權杖（App Check）</td><td>自動產生</td></tr>
+  </table>
+  <p class="muted">※ 未滿 14 歲之兒童，須經法定代理人同意後始得使用。</p>
+  <h2>2. 使用目的</h2>
+  <ul><li>以 AI 進行數學解答之批改、回饋及解析</li><li>提供題目所需之概念地圖及概念說明</li><li>帳號管理、學習資料之備份及還原</li><li>點數購買（應用程式內購買）、購買還原及免費使用額度管理</li><li>防止不當使用及確認應用程式完整性</li><li>回應詢問及改善服務</li></ul>
+  <h2>3. 委託處理及境外傳輸</h2>
+  <p><b>🇨🇳 傳輸至中國之告知：</b>AI 批改、解析及出題係由中國企業 DeepSeek 之伺服器（位於中國）處理，因此您輸入之題目及解答（照片、文字）將傳輸至中國。中國之個人資料保護制度與韓國不同，且當地機關得依中國法令要求提供資料。請避免在照片中拍到姓名、學校、聯絡方式等資訊。本服務不顯示廣告，亦不進行以廣告為目的之追蹤。</p>
+  <p>為進行 AI 批改、解析及營運本服務，公司依下列方式委託處理，其中部分資料將傳輸至境外。使用者於首次啟動應用程式時，另行同意境外傳輸。</p>
+  <table>
+    <tr><th>接收者</th><th>國家</th><th>項目</th><th>目的</th><th>保存期間</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>中國</td><td>題目、解答圖片及文字</td><td>OCR、批改、解析、出題、概念地圖及概念說明、錄音講評摘要</td><td>至目的達成時為止（處理後立即銷毀）</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>美國</td><td>題目文字（新題目與先前題目）</td><td>判定是否為相同題目</td><td>至目的達成時為止（處理後立即銷毀）</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>美國（資料儲存：首爾區域）</td><td>驗證及裝置識別碼、點數／使用量、備份資料</td><td>驗證、資料庫、伺服器執行</td><td>至帳號刪除時為止；紀錄依法令規定期間保存</td></tr>
+  </table>
+  <p>傳輸方式：使用本服務時，透過資訊通信網路加密傳輸。您有權不同意，但若不同意，將無法使用 AI 批改功能。</p>
+  <h2>4. 保存及銷毀</h2>
+  <p>目的達成後立即銷毀。批改用之圖片及文字於處理後立即銷毀，營運紀錄於相關法令規定期間屆滿後銷毀。於應用程式內執行<b>「刪除帳號」</b>時，備份資料、帳號及點數將全部永久刪除。</p>
+  <h2>5. 使用者及法定代理人之權利</h2>
+  <ul><li>得請求查閱、更正、刪除及停止處理</li><li>得於應用程式內透過<b>設定 › 刪除帳號</b>自行刪除</li><li>撤回同意：停止使用或刪除帳號</li><li>未滿 14 歲兒童之法定代理人得行使上述權利</li></ul>
+  <h2>6. 安全維護措施</h2>
+  <p>採用傳輸加密（TLS）、存取權限控管、伺服器安全規則及應用程式完整性驗證（App Check）。</p>
+  <h2>7. 個人資料保護負責人及聯絡方式</h2>
+  <p>保護負責人：주식회사 탑룰 · 聯絡方式：support@tapllul.com</p>
+  <p class="muted">個人資料侵害諮詢：個人資訊侵害申報中心（Personal Information Infringement Report Center, KISA）（privacy.kisa.or.kr / 118）</p>
+  <h2>8. 政策之變更</h2>
+  <p>本政策可能因法令或服務變更而修訂，修訂時將透過應用程式或本頁面公告。</p>
+</div>
+
+<!-- ar -->
+<div data-lang="ar" dir="rtl">
+  <h1>سياسة الخصوصية</h1>
+  <p class="muted">هذه ترجمة؛ وفي حال وجود أي تعارض، تسري النسخة الكورية.</p>
+  <p class="muted">تاريخ السريان: 2026-08-15 · آخر تحديث: 2026-12-07</p>
+  <p>تلتزم 주식회사 탑룰 (Tapllul Inc.) (المشار إليها فيما يلي بـ«الشركة») بـ«قانون حماية المعلومات الشخصية» وغيره من القوانين واللوائح ذات الصلة، وتضع سياسة الخصوصية هذه وتنشرها على النحو التالي. تسري هذه السياسة على تطبيق الهاتف المحمول «MathMaster» (المشار إليه فيما يلي بـ«الخدمة»).</p>
+  <h2>1. المعلومات الشخصية التي نجمعها وطريقة جمعها</h2>
+  <table>
+    <tr><th>الفئة</th><th>البنود</th><th>الطريقة</th></tr>
+    <tr><td>إلزامية</td><td>صور ونصوص المسائل والحلول التي يُدخلها المستخدم</td><td>إدخال مباشر (الكاميرا/الألبوم/النص)</td></tr>
+    <tr><td>اختيارية</td><td>صوت مراجعة الحل (يُحوَّل إلى نص على الجهاز، ولا يُرسَل التسجيل الصوتي الأصلي إلى الخادم)</td><td>تسجيل مباشر</td></tr>
+    <tr><td>الحساب</td><td>معرّف المصادقة (UID)، والبريد الإلكتروني، والاسم المعروض</td><td>تسجيل الدخول عبر Apple/Google</td></tr>
+    <tr><td>تلقائية</td><td>سجلات الاستخدام (معرّف الطلب، والفئة، والوقت)، والرصيد/الاستخدام، ورمز سلامة التطبيق (App Check)</td><td>تُنشأ تلقائيًا</td></tr>
+  </table>
+  <p class="muted">※ لا يجوز للأطفال دون سن 14 عامًا استخدام الخدمة إلا بعد الحصول على موافقة الممثل القانوني.</p>
+  <h2>2. أغراض الاستخدام</h2>
+  <ul><li>تصحيح حلول الرياضيات وتقديم الملاحظات والتحليل بالذكاء الاصطناعي</li><li>تقديم خريطة المفاهيم وشروح المفاهيم اللازمة للمسألة</li><li>إدارة الحساب، والنسخ الاحتياطي لبيانات التعلّم واستعادتها</li><li>شراء الرصيد (الشراء داخل التطبيق) واستعادته وإدارة حدّ الاستخدام المجاني</li><li>منع إساءة الاستخدام والتحقق من سلامة التطبيق</li><li>الرد على الاستفسارات وتحسين الخدمة</li></ul>
+  <h2>3. التعهيد بالمعالجة والنقل إلى الخارج</h2>
+  <p><b>🇨🇳 إشعار النقل إلى الصين:</b> تتم معالجة التصحيح والتحليل وإنشاء المسائل بالذكاء الاصطناعي على خوادم شركة DeepSeek الصينية (الموجودة في الصين)، ولذلك تُرسَل المسائل والحلول التي تُدخلها (الصور والنصوص) إلى الصين. يختلف نظام حماية المعلومات الشخصية في الصين عنه في كوريا، وقد تطلب الجهات المحلية تقديم البيانات وفقًا للقوانين الصينية. يُرجى الحرص على ألا تظهر في الصور الأسماء أو المدارس أو بيانات الاتصال وما شابهها. لا تعرض هذه الخدمة إعلانات ولا تقوم بأي تتبّع لأغراض إعلانية.</p>
+  <p>لأغراض التصحيح والتحليل بالذكاء الاصطناعي وتشغيل الخدمة، نعهد بالمعالجة على النحو المبيّن أدناه، ويُنقل جزء منها إلى الخارج. يوافق المستخدم بشكل منفصل على النقل إلى الخارج عند تشغيل التطبيق لأول مرة.</p>
+  <table>
+    <tr><th>الجهة المتلقية</th><th>الدولة</th><th>البنود</th><th>الغرض</th><th>مدة الاحتفاظ</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>الصين</td><td>صور ونصوص المسائل والحلول</td><td>التعرّف الضوئي على النص (OCR) والتصحيح والتحليل، وإنشاء المسائل، وخريطة المفاهيم وشروح المفاهيم، وتلخيص مراجعات التسجيل</td><td>حتى تحقيق الغرض (تُتلف دون تأخير بعد المعالجة)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>الولايات المتحدة</td><td>نص المسائل (المسألة الجديدة والمسائل السابقة)</td><td>تحديد ما إذا كانت المسألة نفسها</td><td>حتى تحقيق الغرض (تُتلف دون تأخير بعد المعالجة)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>الولايات المتحدة (تخزين البيانات: منطقة سيول)</td><td>معرّفات المصادقة والجهاز، والرصيد/الاستخدام، وبيانات النسخ الاحتياطي</td><td>المصادقة وقاعدة البيانات وتشغيل الخادم</td><td>حتى حذف الحساب، والسجلات للمدة التي يحددها القانون</td></tr>
+  </table>
+  <p>طريقة النقل: تُرسَل البيانات مشفّرة عبر شبكات الاتصالات عند استخدام الخدمة. يحق لك عدم الموافقة، ولكن لن تتمكن في هذه الحالة من استخدام التصحيح بالذكاء الاصطناعي.</p>
+  <h2>4. الاحتفاظ والإتلاف</h2>
+  <p>نُتلف البيانات دون تأخير عند تحقيق الغرض. تُتلف صور ونصوص التصحيح دون تأخير بعد المعالجة، وتُتلف سجلات التشغيل بعد انقضاء المدة التي تحددها القوانين ذات الصلة. عند تنفيذ <b>«حذف الحساب»</b> داخل التطبيق، تُحذف بيانات النسخ الاحتياطي والحساب والرصيد جميعها حذفًا نهائيًا.</p>
+  <h2>5. حقوق المستخدم والممثل القانوني</h2>
+  <ul><li>يمكن طلب الاطلاع على البيانات أو تصحيحها أو حذفها أو إيقاف معالجتها</li><li>يمكن الحذف مباشرةً عبر <b>الإعدادات › حذف الحساب</b> داخل التطبيق</li><li>سحب الموافقة: بالتوقف عن الاستخدام أو حذف الحساب</li><li>يمكن للممثل القانوني للطفل دون سن 14 عامًا ممارسة هذه الحقوق</li></ul>
+  <h2>6. تدابير ضمان الأمان</h2>
+  <p>تطبيق تشفير النقل (TLS)، والتحكم في صلاحيات الوصول، وقواعد أمان الخادم، والتحقق من سلامة التطبيق (App Check).</p>
+  <h2>7. مسؤول حماية المعلومات الشخصية وجهة الاتصال</h2>
+  <p>مسؤول الحماية: 주식회사 탑룰 · للتواصل: support@tapllul.com</p>
+  <p class="muted">الاستشارات بشأن انتهاك المعلومات الشخصية: مركز الإبلاغ عن انتهاكات المعلومات الشخصية (privacy.kisa.or.kr / 118)</p>
+  <h2>8. تعديل السياسة</h2>
+  <p>قد تُعدَّل هذه السياسة تبعًا لتغيّر القوانين أو الخدمة، وعند تعديلها نُعلن ذلك عبر التطبيق أو هذه الصفحة.</p>
+</div>
+
+<!-- ca -->
+<div data-lang="ca">
+  <h1>Política de privadesa</h1>
+  <p class="muted">Això és una traducció; en cas de discrepància, preval la versió coreana.</p>
+  <p class="muted">Data d'entrada en vigor: 2026-08-15 · Última revisió: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (d'ara endavant, «l'Empresa») compleix la Llei de protecció d'informació personal de Corea i la resta de normativa aplicable, i estableix i fa pública aquesta política de privadesa tal com s'indica a continuació. Aquesta política s'aplica a l'aplicació mòbil «MathMaster» (d'ara endavant, «el Servei»).</p>
+  <h2>1. Dades personals que es recullen i mètode de recollida</h2>
+  <table>
+    <tr><th>Categoria</th><th>Dades</th><th>Mètode</th></tr>
+    <tr><td>Obligatòries</td><td>Imatges i text de problemes i solucions introduïts per l'usuari</td><td>Introducció directa (càmera/àlbum/text)</td></tr>
+    <tr><td>Opcionals</td><td>Àudio de revisió de la solució (es transcriu al dispositiu; l'àudio original no s'envia al servidor)</td><td>Gravació directa</td></tr>
+    <tr><td>Compte</td><td>Identificador d'autenticació (UID), correu electrònic, nom visible</td><td>Inici de sessió amb Apple/Google</td></tr>
+    <tr><td>Automàtiques</td><td>Registres d'ús (identificador de sol·licitud, nivell, hora), crèdits/ús, testimoni d'integritat de l'app (App Check)</td><td>Generació automàtica</td></tr>
+  </table>
+  <p class="muted">※ Els menors de 14 anys només poden fer servir el Servei amb el consentiment del seu representant legal.</p>
+  <h2>2. Finalitats de l'ús</h2>
+  <ul><li>Correcció, comentaris i anàlisi de solucions de matemàtiques amb AI</li><li>Mapa de conceptes i explicacions dels conceptes necessaris per al problema</li><li>Gestió del compte i còpia de seguretat/restauració de les dades d'aprenentatge</li><li>Compra (compra dins l'app) i restauració de crèdits, i gestió del límit d'ús gratuït</li><li>Prevenció d'usos fraudulents i verificació de la integritat de l'app</li><li>Atenció a consultes i millora del Servei</li></ul>
+  <h2>3. Encàrrec de tractament i transferències internacionals</h2>
+  <p><b>🇨🇳 Avís de transferència a la Xina:</b> la correcció, l'anàlisi i la creació de problemes amb AI es processen als servidors de DeepSeek, una empresa xinesa (ubicats a la Xina), de manera que els problemes i les solucions que introdueixes (fotos i text) s'envien a la Xina. El règim de protecció de dades personals de la Xina és diferent del de Corea, i les autoritats locals poden exigir l'accés a les dades d'acord amb la legislació xinesa. Evita que a les fotos hi apareguin noms, escoles, dades de contacte, etc. Aquest Servei no mostra anuncis ni fa cap seguiment amb finalitats publicitàries.</p>
+  <p>Per a la correcció i l'anàlisi amb AI i per al funcionament del Servei, encarreguem el tractament tal com s'indica a continuació, i una part es transfereix a l'estranger. L'usuari dona un consentiment específic per a la transferència internacional en obrir l'app per primer cop.</p>
+  <table>
+    <tr><th>Destinatari</th><th>País</th><th>Dades</th><th>Finalitat</th><th>Període de conservació</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Xina</td><td>Imatges i text de problemes i solucions</td><td>Reconeixement de text (OCR), correcció i anàlisi, creació de problemes, mapa de conceptes i explicacions de conceptes, resum de revisions gravades</td><td>Fins que s'assoleixi la finalitat (es destrueixen sense demora després del tractament)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>Estats Units</td><td>Text dels problemes (problema nou i problemes anteriors)</td><td>Determinar si es tracta del mateix problema</td><td>Fins que s'assoleixi la finalitat (es destrueixen sense demora després del tractament)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>Estats Units (emmagatzematge de dades: regió de Seül)</td><td>Identificadors d'autenticació i del dispositiu, crèdits/ús, dades de còpia de seguretat</td><td>Autenticació, base de dades i execució del servidor</td><td>Fins a l'eliminació del compte; els registres, durant el període que estableix la llei</td></tr>
+  </table>
+  <p>Mètode de transferència: transmissió xifrada per xarxes de telecomunicacions en fer servir el Servei. Tens dret a no donar el consentiment, però en aquest cas no podràs fer servir la correcció amb AI.</p>
+  <h2>4. Conservació i destrucció</h2>
+  <p>Les dades es destrueixen sense demora un cop assolida la finalitat. Les imatges i el text per a la correcció es destrueixen sense demora després del tractament, i els registres operatius es destrueixen un cop transcorregut el període que estableix la normativa aplicable. Si executes <b>«Elimina el compte»</b> a l'app, se suprimeixen permanentment les dades de còpia de seguretat, el compte i els crèdits.</p>
+  <h2>5. Drets de l'usuari i del representant legal</h2>
+  <ul><li>Pots sol·licitar l'accés, la rectificació, la supressió o la suspensió del tractament</li><li>Pots eliminar les dades directament a <b>Configuració › Elimina el compte</b> dins l'app</li><li>Retirada del consentiment: deixant de fer servir el Servei o eliminant el compte</li><li>El representant legal d'un menor de 14 anys pot exercir aquests drets</li></ul>
+  <h2>6. Mesures de seguretat</h2>
+  <p>Xifratge en la transmissió (TLS), control dels permisos d'accés, regles de seguretat del servidor i verificació de la integritat de l'app (App Check).</p>
+  <h2>7. Responsable de protecció de dades i contacte</h2>
+  <p>Responsable de protecció de dades: 주식회사 탑룰 · Contacte: support@tapllul.com</p>
+  <p class="muted">Consultes sobre vulneracions de dades personals: Centre de denúncies de vulneració de dades personals de Corea (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Modificacions de la política</h2>
+  <p>Aquesta política es pot modificar d'acord amb els canvis legals o del Servei; en cas de modificació, s'anunciarà a l'app o en aquesta pàgina.</p>
+</div>
+
+<!-- cs -->
+<div data-lang="cs">
+  <h1>Zásady ochrany osobních údajů</h1>
+  <p class="muted">Toto je překlad; v případě rozporu má přednost korejská verze.</p>
+  <p class="muted">Datum účinnosti: 2026-08-15 · Poslední změna: 2026-12-07</p>
+  <p>Společnost 주식회사 탑룰 (Tapllul Inc.) (dále jen „Společnost“) dodržuje korejský zákon o ochraně osobních údajů a další související právní předpisy a stanovuje a zveřejňuje tyto zásady ochrany osobních údajů. Tyto zásady se vztahují na mobilní aplikaci „MathMaster“ (dále jen „Služba“).</p>
+  <h2>1. Shromažďované osobní údaje a způsob jejich získávání</h2>
+  <table>
+    <tr><th>Kategorie</th><th>Údaje</th><th>Způsob</th></tr>
+    <tr><td>Povinné</td><td>Obrázky a text úloh a řešení zadané uživatelem</td><td>Přímé zadání (fotoaparát/album/text)</td></tr>
+    <tr><td>Volitelné</td><td>Hlasový záznam k rozboru řešení (převod na text v zařízení, původní zvuk se na server neodesílá)</td><td>Přímé nahrávání</td></tr>
+    <tr><td>Účet</td><td>Identifikátor ověření (UID), e-mail, zobrazované jméno</td><td>Přihlášení přes Apple/Google</td></tr>
+    <tr><td>Automatické</td><td>Záznamy o používání (identifikátor požadavku, úroveň, čas), kredity/využití, token integrity aplikace (App Check)</td><td>Automatické generování</td></tr>
+  </table>
+  <p class="muted">※ Děti mladší 14 let mohou Službu používat pouze se souhlasem zákonného zástupce.</p>
+  <h2>2. Účely zpracování</h2>
+  <ul><li>Hodnocení řešení z matematiky, zpětná vazba a rozbor pomocí AI</li><li>Poskytování mapy pojmů a vysvětlení pojmů potřebných k úloze</li><li>Správa účtu, zálohování a obnova studijních dat</li><li>Nákup kreditů (nákup v aplikaci), jejich obnova a správa limitu bezplatného použití</li><li>Prevence zneužití a ověřování integrity aplikace</li><li>Vyřizování dotazů a zlepšování Služby</li></ul>
+  <h2>3. Svěření zpracování a předávání do zahraničí</h2>
+  <p><b>🇨🇳 Upozornění na předávání do Číny:</b> Hodnocení, rozbor a tvorba úloh pomocí AI probíhají na serverech čínské společnosti DeepSeek (umístěných v Číně), proto jsou úlohy a řešení, které zadáš (fotky a text), odesílány do Číny. Systém ochrany osobních údajů v Číně se liší od korejského a místní orgány mohou podle čínských zákonů požadovat poskytnutí dat. Dbej prosím na to, aby na fotkách nebylo vidět jméno, škola, kontaktní údaje apod. Tato Služba nezobrazuje reklamy a neprovádí sledování pro reklamní účely.</p>
+  <p>Pro hodnocení a rozbor pomocí AI a pro provoz Služby svěřujeme zpracování níže uvedeným subjektům a část údajů je předávána do zahraničí. Uživatel s předáváním do zahraničí vyjadřuje samostatný souhlas při prvním spuštění aplikace.</p>
+  <table>
+    <tr><th>Příjemce</th><th>Země</th><th>Údaje</th><th>Účel</th><th>Doba uchování</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Čína</td><td>Obrázky a text úloh a řešení</td><td>OCR, hodnocení a rozbor, tvorba úloh, mapa pojmů a vysvětlení pojmů, shrnutí hlasového rozboru</td><td>Do splnění účelu (po zpracování neprodleně zničeny)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>USA</td><td>Text úloh (nová úloha a předchozí úlohy)</td><td>Určení, zda jde o stejnou úlohu</td><td>Do splnění účelu (po zpracování neprodleně zničeny)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>USA (ukládání dat: region Soul)</td><td>Identifikátory ověření a zařízení, kredity/využití, zálohovaná data</td><td>Ověření, databáze, běh serveru</td><td>Do smazání účtu, záznamy po dobu stanovenou zákonem</td></tr>
+  </table>
+  <p>Způsob předání: šifrovaný přenos přes komunikační sítě při používání Služby. Máš právo souhlas neudělit, v takovém případě však nebudeš moci používat hodnocení pomocí AI.</p>
+  <h2>4. Uchovávání a likvidace</h2>
+  <p>Po splnění účelu údaje neprodleně zlikvidujeme. Obrázky a text k hodnocení jsou po zpracování neprodleně zničeny, provozní záznamy jsou zlikvidovány po uplynutí doby stanovené příslušnými předpisy. Po provedení <b>„Smazat účet“</b> v aplikaci jsou zálohovaná data, účet i kredity trvale smazány.</p>
+  <h2>5. Práva uživatele a zákonného zástupce</h2>
+  <ul><li>Můžeš požádat o přístup, opravu, výmaz nebo pozastavení zpracování</li><li>Údaje můžeš smazat sám v aplikaci přes <b>Nastavení › Smazat účet</b></li><li>Odvolání souhlasu: ukončením používání nebo smazáním účtu</li><li>Zákonný zástupce dítěte mladšího 14 let může tato práva uplatnit</li></ul>
+  <h2>6. Bezpečnostní opatření</h2>
+  <p>Šifrování přenosu (TLS), řízení přístupových oprávnění, bezpečnostní pravidla serveru a ověřování integrity aplikace (App Check).</p>
+  <h2>7. Pověřenec pro ochranu osobních údajů a kontakt</h2>
+  <p>Odpovědná osoba: 주식회사 탑룰 · Kontakt: support@tapllul.com</p>
+  <p class="muted">Poradenství při porušení ochrany osobních údajů: korejské Centrum pro hlášení porušení ochrany osobních údajů (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Změny zásad</h2>
+  <p>Tyto zásady mohou být změněny v souvislosti se změnou právních předpisů nebo Služby; o změnách informujeme v aplikaci nebo na této stránce.</p>
+</div>
+
+<!-- da -->
+<div data-lang="da">
+  <h1>Privatlivspolitik</h1>
+  <p class="muted">Dette er en oversættelse; ved uoverensstemmelser har den koreanske version forrang.</p>
+  <p class="muted">Gældende fra: 2026-08-15 · Senest opdateret: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (herefter “virksomheden”) overholder den koreanske lov om beskyttelse af personoplysninger (Personal Information Protection Act) og anden relevant lovgivning og fastsætter og offentliggør denne privatlivspolitik som følger. Politikken gælder for mobilapplikationen “MathMaster” (herefter “tjenesten”).</p>
+  <h2>1. Hvilke personoplysninger vi indsamler, og hvordan</h2>
+  <table>
+    <tr><th>Kategori</th><th>Oplysninger</th><th>Metode</th></tr>
+    <tr><td>Påkrævet</td><td>Billeder og tekst af opgaver og løsninger, som brugeren indtaster</td><td>Indtastes af brugeren (kamera/album/tekst)</td></tr>
+    <tr><td>Valgfrit</td><td>Lyd fra gennemgang af løsningen (omdannes til tekst på enheden; den originale lyd sendes ikke til serveren)</td><td>Optages af brugeren</td></tr>
+    <tr><td>Konto</td><td>Godkendelses-id (UID), e-mail, visningsnavn</td><td>Log ind med Apple/Google</td></tr>
+    <tr><td>Automatisk</td><td>Brugslog (anmodnings-id, niveau, tidspunkt), kreditter/forbrug, app-integritetstoken (App Check)</td><td>Genereres automatisk</td></tr>
+  </table>
+  <p class="muted">※ Børn under 14 år må kun bruge tjenesten med samtykke fra deres juridiske værge.</p>
+  <h2>2. Formål med behandlingen</h2>
+  <ul><li>AI-baseret retning, feedback og analyse af matematikløsninger</li><li>Begrebskort og begrebsforklaringer til opgaver</li><li>Kontoadministration samt sikkerhedskopiering og gendannelse af læringsdata</li><li>Køb af kreditter (køb i appen), gendannelse af køb og styring af den gratis brugsgrænse</li><li>Forebyggelse af misbrug og kontrol af appens integritet</li><li>Besvarelse af henvendelser og forbedring af tjenesten</li></ul>
+  <h2>3. Databehandlere og overførsel til udlandet</h2>
+  <p><b>🇨🇳 Meddelelse om overførsel til Kina:</b> AI-retning, analyse og oprettelse af opgaver behandles på servere (placeret i Kina), der tilhører den kinesiske virksomhed DeepSeek, så de opgaver og løsninger, du indtaster (billeder og tekst), sendes til Kina. Kina har en anden ordning for beskyttelse af personoplysninger end Korea, og lokale myndigheder kan i henhold til kinesisk lov kræve udlevering af data. Sørg for, at navn, skole, kontaktoplysninger og lignende ikke fremgår af dine billeder. Tjenesten viser ingen reklamer og foretager ingen sporing til reklameformål.</p>
+  <p>For at kunne tilbyde AI-retning og analyse og drive tjenesten overlader vi behandlingen til nedenstående parter, og en del af oplysningerne overføres til udlandet. Brugeren giver særskilt samtykke til overførslen til udlandet, første gang appen startes.</p>
+  <table>
+    <tr><th>Modtager</th><th>Land</th><th>Oplysninger</th><th>Formål</th><th>Opbevaringsperiode</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Kina</td><td>Billeder og tekst af opgaver og løsninger</td><td>OCR, retning og analyse, oprettelse af opgaver, begrebskort og begrebsforklaringer, opsummering af optagede gennemgange</td><td>Indtil formålet er opfyldt (slettes straks efter behandling)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>USA</td><td>Opgavetekst (nye og tidligere opgaver)</td><td>Afgørelse af, om to opgaver er ens</td><td>Indtil formålet er opfyldt (slettes straks efter behandling)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>USA (datalagring: Seoul-regionen)</td><td>Godkendelses- og enheds-id'er, kreditter/forbrug, sikkerhedskopierede data</td><td>Godkendelse, database og serverkørsel</td><td>Indtil kontoen slettes; logfiler i den lovpligtige periode</td></tr>
+  </table>
+  <p>Overførselsmetode: krypteret overførsel via informations- og kommunikationsnetværk, når tjenesten bruges. Du har ret til at undlade at give samtykke, men uden samtykke kan AI-retning ikke bruges.</p>
+  <h2>4. Opbevaring og sletning</h2>
+  <p>Oplysninger slettes straks, når formålet er opfyldt. Billeder og tekst til retning slettes straks efter behandling, og driftslogfiler slettes efter den periode, der kræves i relevant lovgivning. Når du vælger <b>‘Slet konto’</b> i appen, slettes dine sikkerhedskopierede data, din konto og dine kreditter permanent.</p>
+  <h2>5. Rettigheder for brugere og juridiske værger</h2>
+  <ul><li>Du kan anmode om indsigt, berigtigelse, sletning og ophør af behandling</li><li>Du kan selv slette via <b>Indstillinger › Slet konto</b> i appen</li><li>Tilbagetrækning af samtykke: stop med at bruge tjenesten, eller slet kontoen</li><li>Juridiske værger for børn under 14 år kan udøve disse rettigheder</li></ul>
+  <h2>6. Sikkerhedsforanstaltninger</h2>
+  <p>Kryptering under overførsel (TLS), adgangskontrol, sikkerhedsregler på serveren og kontrol af appens integritet (App Check).</p>
+  <h2>7. Ansvarlig for beskyttelse af personoplysninger og kontakt</h2>
+  <p>Ansvarlig for beskyttelse af personoplysninger: 주식회사 탑룰 · Kontakt: support@tapllul.com</p>
+  <p class="muted">Rådgivning om krænkelser af personoplysninger: Personal Information Infringement Report Center (KISA) (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Ændringer af politikken</h2>
+  <p>Politikken kan blive ændret som følge af ændringer i lovgivningen eller tjenesten; ved ændringer giver vi besked i appen eller på denne side.</p>
+</div>
+
+<!-- de -->
+<div data-lang="de">
+  <h1>Datenschutzerklärung</h1>
+  <p class="muted">Dies ist eine Übersetzung; im Fall von Abweichungen ist die koreanische Fassung maßgeblich.</p>
+  <p class="muted">Gültig ab: 2026-08-15 · Zuletzt geändert: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (im Folgenden „Unternehmen“) hält das koreanische Gesetz zum Schutz personenbezogener Daten (Personal Information Protection Act) und weitere einschlägige Gesetze ein und legt die folgende Datenschutzerklärung fest und veröffentlicht sie. Diese Erklärung gilt für die mobile Anwendung „MathMaster“ (im Folgenden „Dienst“).</p>
+  <h2>1. Erhobene personenbezogene Daten und Art der Erhebung</h2>
+  <table>
+    <tr><th>Kategorie</th><th>Daten</th><th>Art der Erhebung</th></tr>
+    <tr><td>Erforderlich</td><td>Vom Nutzer eingegebene Bilder und Texte von Aufgaben und Lösungen</td><td>Direkte Eingabe (Kamera/Album/Text)</td></tr>
+    <tr><td>Optional</td><td>Sprachaufnahme zur Lösungsbesprechung (Umwandlung in Text auf dem Gerät; die Originalaufnahme wird nicht an Server übertragen)</td><td>Eigene Aufnahme</td></tr>
+    <tr><td>Konto</td><td>Authentifizierungskennung (UID), E-Mail-Adresse, Anzeigename</td><td>Anmeldung mit Apple/Google</td></tr>
+    <tr><td>Automatisch</td><td>Nutzungsprotokolle (Anfrage-ID, Stufe, Zeitpunkt), Credits/Nutzungsumfang, App-Integritätstoken (App Check)</td><td>Automatisch erzeugt</td></tr>
+  </table>
+  <p class="muted">※ Kinder unter 14 Jahren dürfen den Dienst nur mit Einwilligung ihres gesetzlichen Vertreters nutzen.</p>
+  <h2>2. Zwecke der Verarbeitung</h2>
+  <ul><li>KI-gestützte Bewertung, Rückmeldung und Analyse von Mathematiklösungen</li><li>Bereitstellung von Konzeptkarten und Konzepterklärungen zu Aufgaben</li><li>Kontoverwaltung, Sicherung und Wiederherstellung von Lerndaten</li><li>Kauf von Credits (In-App-Kauf), Wiederherstellung von Käufen und Verwaltung des kostenlosen Nutzungskontingents</li><li>Verhinderung von Missbrauch und Prüfung der App-Integrität</li><li>Bearbeitung von Anfragen und Verbesserung des Dienstes</li></ul>
+  <h2>3. Auftragsverarbeitung und Übermittlung ins Ausland</h2>
+  <p><b>🇨🇳 Hinweis zur Übermittlung nach China:</b> KI-Bewertung, Analyse und Aufgabenerstellung werden auf Servern (mit Standort in China) des chinesischen Unternehmens DeepSeek verarbeitet; die von dir eingegebenen Aufgaben und Lösungen (Fotos und Text) werden daher nach China übermittelt. Das Datenschutzsystem Chinas unterscheidet sich von dem Koreas, und örtliche Behörden können nach chinesischem Recht die Herausgabe von Daten verlangen. Achte bitte darauf, dass Name, Schule, Kontaktdaten usw. nicht auf deinen Fotos zu sehen sind. Der Dienst zeigt keine Werbung an und führt kein Tracking zu Werbezwecken durch.</p>
+  <p>Für die KI-Bewertung und -Analyse sowie den Betrieb des Dienstes beauftragen wir die nachstehenden Empfänger mit der Verarbeitung; ein Teil der Daten wird dabei ins Ausland übermittelt. Nutzer willigen beim ersten Start der App gesondert in die Übermittlung ins Ausland ein.</p>
+  <table>
+    <tr><th>Empfänger</th><th>Land</th><th>Daten</th><th>Zweck</th><th>Aufbewahrungsdauer</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>China</td><td>Bilder und Texte von Aufgaben und Lösungen</td><td>OCR, Bewertung und Analyse, Aufgabenerstellung, Konzeptkarten und Konzepterklärungen, Zusammenfassung von Sprachaufnahme-Besprechungen</td><td>Bis zur Erreichung des Zwecks (unverzügliche Löschung nach der Verarbeitung)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>USA</td><td>Aufgabentext (neue und frühere Aufgaben)</td><td>Erkennung identischer Aufgaben</td><td>Bis zur Erreichung des Zwecks (unverzügliche Löschung nach der Verarbeitung)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>USA (Datenspeicherung: Region Seoul)</td><td>Authentifizierungs- und Gerätekennungen, Credits/Nutzungsumfang, Sicherungsdaten</td><td>Authentifizierung, Datenbank, Serverausführung</td><td>Bis zur Löschung des Kontos; Protokolle für die gesetzlich vorgeschriebene Dauer</td></tr>
+  </table>
+  <p>Art der Übermittlung: verschlüsselte Übertragung über Informations- und Kommunikationsnetze bei Nutzung des Dienstes. Du hast das Recht, die Einwilligung zu verweigern; ohne Einwilligung kann die KI-Bewertung jedoch nicht genutzt werden.</p>
+  <h2>4. Aufbewahrung und Löschung</h2>
+  <p>Daten werden unverzüglich gelöscht, sobald ihr Zweck erreicht ist. Bilder und Texte zur Bewertung werden nach der Verarbeitung unverzüglich gelöscht; Betriebsprotokolle werden nach Ablauf der gesetzlich vorgeschriebenen Frist gelöscht. Wenn du in der App <b>„Konto löschen“</b> ausführst, werden Sicherungsdaten, Konto und Credits dauerhaft gelöscht.</p>
+  <h2>5. Rechte der Nutzer und gesetzlichen Vertreter</h2>
+  <ul><li>Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung</li><li>Direkte Löschung in der App über <b>Einstellungen › Konto löschen</b></li><li>Widerruf der Einwilligung: Nutzung beenden oder Konto löschen</li><li>Gesetzliche Vertreter von Kindern unter 14 Jahren können diese Rechte ausüben</li></ul>
+  <h2>6. Sicherheitsmaßnahmen</h2>
+  <p>Verschlüsselung bei der Übertragung (TLS), Zugriffskontrollen, serverseitige Sicherheitsregeln und Prüfung der App-Integrität (App Check).</p>
+  <h2>7. Datenschutzbeauftragter und Kontakt</h2>
+  <p>Datenschutzbeauftragter: 주식회사 탑룰 · Kontakt: support@tapllul.com</p>
+  <p class="muted">Beratung bei Datenschutzverletzungen: Personal Information Infringement Report Center (KISA) (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Änderungen dieser Erklärung</h2>
+  <p>Diese Erklärung kann aufgrund von Gesetzes- oder Dienständerungen angepasst werden; Änderungen werden in der App oder auf dieser Seite bekannt gegeben.</p>
+</div>
+
+<!-- el -->
+<div data-lang="el">
+  <h1>Πολιτική απορρήτου</h1>
+  <p class="muted">Πρόκειται για μετάφραση· σε περίπτωση απόκλισης υπερισχύει η κορεατική έκδοση.</p>
+  <p class="muted">Ημερομηνία ισχύος: 2026-08-15 · Τελευταία αναθεώρηση: 2026-12-07</p>
+  <p>Η 주식회사 탑룰 (Tapllul Inc.) (εφεξής η «Εταιρεία») συμμορφώνεται με τον κορεατικό νόμο για την προστασία προσωπικών πληροφοριών (Personal Information Protection Act) και τη λοιπή σχετική νομοθεσία, και θεσπίζει και δημοσιεύει την παρούσα πολιτική απορρήτου ως εξής. Η πολιτική εφαρμόζεται στην εφαρμογή για κινητές συσκευές «MathMaster» (εφεξής η «Υπηρεσία»).</p>
+  <h2>1. Προσωπικά δεδομένα που συλλέγουμε και τρόπος συλλογής</h2>
+  <table>
+    <tr><th>Κατηγορία</th><th>Δεδομένα</th><th>Τρόπος</th></tr>
+    <tr><td>Υποχρεωτικά</td><td>Εικόνες και κείμενο προβλημάτων και λύσεων που εισάγει ο χρήστης</td><td>Άμεση εισαγωγή (κάμερα/άλμπουμ/κείμενο)</td></tr>
+    <tr><td>Προαιρετικά</td><td>Ηχογράφηση ανασκόπησης λύσης (μετατροπή σε κείμενο στη συσκευή· ο αρχικός ήχος δεν αποστέλλεται σε διακομιστή)</td><td>Ηχογράφηση από τον χρήστη</td></tr>
+    <tr><td>Λογαριασμός</td><td>Αναγνωριστικό ταυτοποίησης (UID), email, εμφανιζόμενο όνομα</td><td>Σύνδεση με Apple/Google</td></tr>
+    <tr><td>Αυτόματα</td><td>Αρχεία χρήσης (αναγνωριστικό αιτήματος, επίπεδο, ώρα), πιστώσεις/χρήση, διακριτικό ακεραιότητας εφαρμογής (App Check)</td><td>Αυτόματη δημιουργία</td></tr>
+  </table>
+  <p class="muted">※ Τα παιδιά κάτω των 14 ετών μπορούν να χρησιμοποιούν την Υπηρεσία μόνο με τη συγκατάθεση του νόμιμου εκπροσώπου τους.</p>
+  <h2>2. Σκοποί χρήσης</h2>
+  <ul><li>Βαθμολόγηση, σχόλια και ανάλυση μαθηματικών λύσεων με AI</li><li>Παροχή χαρτών εννοιών και εξηγήσεων εννοιών για τα προβλήματα</li><li>Διαχείριση λογαριασμού, δημιουργία αντιγράφων ασφαλείας και επαναφορά δεδομένων μελέτης</li><li>Αγορά πιστώσεων (αγορά εντός εφαρμογής), επαναφορά αγορών και διαχείριση του ορίου δωρεάν χρήσης</li><li>Πρόληψη κατάχρησης και επαλήθευση της ακεραιότητας της εφαρμογής</li><li>Απάντηση σε ερωτήματα και βελτίωση της Υπηρεσίας</li></ul>
+  <h2>3. Ανάθεση επεξεργασίας και διαβίβαση στο εξωτερικό</h2>
+  <p><b>🇨🇳 Ενημέρωση για τη διαβίβαση στην Κίνα:</b> Η βαθμολόγηση, η ανάλυση και η δημιουργία προβλημάτων με AI γίνονται σε διακομιστές (που βρίσκονται στην Κίνα) της κινεζικής εταιρείας DeepSeek, επομένως τα προβλήματα και οι λύσεις που εισάγεις (φωτογραφίες και κείμενο) αποστέλλονται στην Κίνα. Το καθεστώς προστασίας προσωπικών δεδομένων της Κίνας διαφέρει από αυτό της Κορέας, και οι τοπικές αρχές μπορούν, σύμφωνα με το κινεζικό δίκαιο, να ζητήσουν την παροχή δεδομένων. Φρόντισε να μη φαίνονται στις φωτογραφίες σου όνομα, σχολείο, στοιχεία επικοινωνίας κ.λπ. Η Υπηρεσία δεν προβάλλει διαφημίσεις και δεν κάνει παρακολούθηση για διαφημιστικούς σκοπούς.</p>
+  <p>Για τη βαθμολόγηση και την ανάλυση με AI και τη λειτουργία της Υπηρεσίας, αναθέτουμε την επεξεργασία στους παρακάτω αποδέκτες, και μέρος των δεδομένων διαβιβάζεται στο εξωτερικό. Ο χρήστης συναινεί χωριστά στη διαβίβαση στο εξωτερικό κατά την πρώτη εκκίνηση της εφαρμογής.</p>
+  <table>
+    <tr><th>Αποδέκτης</th><th>Χώρα</th><th>Δεδομένα</th><th>Σκοπός</th><th>Περίοδος διατήρησης</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Κίνα</td><td>Εικόνες και κείμενο προβλημάτων και λύσεων</td><td>OCR, βαθμολόγηση και ανάλυση, δημιουργία προβλημάτων, χάρτες εννοιών και εξηγήσεις εννοιών, σύνοψη ηχογραφημένων ανασκοπήσεων</td><td>Έως την εκπλήρωση του σκοπού (καταστροφή χωρίς καθυστέρηση μετά την επεξεργασία)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>ΗΠΑ</td><td>Κείμενο προβλημάτων (νέα και προηγούμενα προβλήματα)</td><td>Εντοπισμός ίδιων προβλημάτων</td><td>Έως την εκπλήρωση του σκοπού (καταστροφή χωρίς καθυστέρηση μετά την επεξεργασία)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>ΗΠΑ (αποθήκευση δεδομένων: περιοχή Σεούλ)</td><td>Αναγνωριστικά ταυτοποίησης και συσκευής, πιστώσεις/χρήση, δεδομένα αντιγράφων ασφαλείας</td><td>Ταυτοποίηση, βάση δεδομένων, εκτέλεση διακομιστή</td><td>Έως τη διαγραφή του λογαριασμού· τα αρχεία καταγραφής για το διάστημα που ορίζει ο νόμος</td></tr>
+  </table>
+  <p>Τρόπος διαβίβασης: κρυπτογραφημένη μετάδοση μέσω δικτύων πληροφοριών και επικοινωνιών κατά τη χρήση της Υπηρεσίας. Έχεις δικαίωμα να μη συναινέσεις, αλλά χωρίς συναίνεση δεν μπορείς να χρησιμοποιήσεις τη βαθμολόγηση με AI.</p>
+  <h2>4. Διατήρηση και καταστροφή</h2>
+  <p>Τα δεδομένα καταστρέφονται χωρίς καθυστέρηση μόλις εκπληρωθεί ο σκοπός τους. Οι εικόνες και τα κείμενα για βαθμολόγηση καταστρέφονται χωρίς καθυστέρηση μετά την επεξεργασία, ενώ τα αρχεία καταγραφής λειτουργίας καταστρέφονται μετά την περίοδο που ορίζει η σχετική νομοθεσία. Όταν επιλέξεις <b>«Διαγραφή λογαριασμού»</b> στην εφαρμογή, τα αντίγραφα ασφαλείας, ο λογαριασμός και οι πιστώσεις σου διαγράφονται οριστικά.</p>
+  <h2>5. Δικαιώματα χρηστών και νόμιμων εκπροσώπων</h2>
+  <ul><li>Δικαίωμα πρόσβασης, διόρθωσης, διαγραφής και αναστολής της επεξεργασίας</li><li>Άμεση διαγραφή μέσω <b>Ρυθμίσεις › Διαγραφή λογαριασμού</b> στην εφαρμογή</li><li>Ανάκληση συναίνεσης: διακοπή χρήσης ή διαγραφή λογαριασμού</li><li>Οι νόμιμοι εκπρόσωποι παιδιών κάτω των 14 ετών μπορούν να ασκήσουν αυτά τα δικαιώματα</li></ul>
+  <h2>6. Μέτρα ασφαλείας</h2>
+  <p>Κρυπτογράφηση κατά τη μετάδοση (TLS), έλεγχος δικαιωμάτων πρόσβασης, κανόνες ασφαλείας διακομιστή και επαλήθευση ακεραιότητας εφαρμογής (App Check).</p>
+  <h2>7. Υπεύθυνος προστασίας προσωπικών δεδομένων και επικοινωνία</h2>
+  <p>Υπεύθυνος προστασίας δεδομένων: 주식회사 탑룰 · Επικοινωνία: support@tapllul.com</p>
+  <p class="muted">Συμβουλές για παραβιάσεις προσωπικών δεδομένων: Personal Information Infringement Report Center (KISA) (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Αλλαγές της πολιτικής</h2>
+  <p>Η πολιτική μπορεί να αναθεωρηθεί λόγω αλλαγών στη νομοθεσία ή στην Υπηρεσία· τυχόν αναθεωρήσεις ανακοινώνονται στην εφαρμογή ή σε αυτή τη σελίδα.</p>
+</div>
+
+<!-- es -->
+<div data-lang="es">
+  <h1>Política de privacidad</h1>
+  <p class="muted">Esta es una traducción; en caso de discrepancia, prevalece la versión en coreano.</p>
+  <p class="muted">Fecha de entrada en vigor: 2026-08-15 · Última modificación: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (en adelante, la «Empresa») cumple la Ley de Protección de Datos Personales de Corea y demás normativa aplicable, y establece y publica la presente Política de privacidad. Esta política se aplica a la aplicación móvil «MathMaster» (en adelante, el «Servicio»).</p>
+  <h2>1. Datos personales recopilados y método de recogida</h2>
+  <table>
+    <tr><th>Categoría</th><th>Datos</th><th>Método</th></tr>
+    <tr><td>Obligatorios</td><td>Imágenes y texto de los problemas y soluciones introducidos por el usuario</td><td>Introducción directa (cámara/álbum/texto)</td></tr>
+    <tr><td>Opcionales</td><td>Audio de revisión de la solución (convertido a texto en el dispositivo; el audio original no se envía al servidor)</td><td>Grabación directa</td></tr>
+    <tr><td>Cuenta</td><td>Identificador de autenticación (UID), correo electrónico, nombre visible</td><td>Inicio de sesión con Apple/Google</td></tr>
+    <tr><td>Automáticos</td><td>Registros de uso (identificador de solicitud, nivel, hora), créditos/uso, token de integridad de la app (App Check)</td><td>Generación automática</td></tr>
+  </table>
+  <p class="muted">※ Los menores de 14 años solo pueden usar el Servicio con el consentimiento de su representante legal.</p>
+  <h2>2. Finalidades del tratamiento</h2>
+  <ul><li>Corrección, comentarios y análisis de soluciones matemáticas mediante AI</li><li>Mapa de conceptos y explicaciones de los conceptos necesarios para el problema</li><li>Gestión de la cuenta, copia de seguridad y restauración de los datos de estudio</li><li>Compra (compra dentro de la app) y restauración de créditos, y gestión del límite de uso gratuito</li><li>Prevención del uso fraudulento y verificación de la integridad de la app</li><li>Atención de consultas y mejora del Servicio</li></ul>
+  <h2>3. Encargo del tratamiento y transferencias internacionales</h2>
+  <p><b>🇨🇳 Aviso de transferencia a China:</b> La corrección, el análisis y la creación de problemas con AI se procesan en servidores de DeepSeek, empresa china (ubicados en China), por lo que los problemas y soluciones que introduzcas (fotos y texto) se envían a China. El régimen de protección de datos personales de China es distinto del de Corea, y las autoridades locales pueden exigir la entrega de datos conforme a la legislación china. Procura que en las fotos no aparezcan nombres, centros educativos, datos de contacto, etc. Este Servicio no muestra anuncios ni realiza seguimiento con fines publicitarios.</p>
+  <p>Para la corrección y el análisis con AI y la gestión del Servicio, encargamos el tratamiento como se indica a continuación, y parte de los datos se transfiere al extranjero. El usuario da su consentimiento por separado a la transferencia internacional al iniciar la app por primera vez.</p>
+  <table>
+    <tr><th>Destinatario</th><th>País</th><th>Datos</th><th>Finalidad</th><th>Plazo de conservación</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>China</td><td>Imágenes y texto de problemas y soluciones</td><td>OCR, corrección y análisis, creación de problemas, mapa de conceptos y explicaciones de conceptos, resumen de revisiones grabadas</td><td>Hasta cumplir la finalidad (se destruyen sin demora tras el tratamiento)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>EE. UU.</td><td>Texto de los problemas (problema nuevo y problemas anteriores)</td><td>Detección de problemas idénticos</td><td>Hasta cumplir la finalidad (se destruyen sin demora tras el tratamiento)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>EE. UU. (almacenamiento de datos: región de Seúl)</td><td>Identificadores de autenticación y del dispositivo, créditos/uso, datos de copia de seguridad</td><td>Autenticación, base de datos y ejecución en servidor</td><td>Hasta la eliminación de la cuenta; los registros, durante el plazo legal</td></tr>
+  </table>
+  <p>Método de transferencia: transmisión cifrada a través de redes de comunicación al usar el Servicio. Tienes derecho a no dar tu consentimiento, pero si no lo das no podrás usar la corrección con AI.</p>
+  <h2>4. Conservación y destrucción</h2>
+  <p>Los datos se destruyen sin demora una vez cumplida su finalidad. Las imágenes y el texto para la corrección se destruyen sin demora tras su tratamiento, y los registros de funcionamiento se destruyen al finalizar el plazo establecido por la normativa aplicable. Al ejecutar <b>«Eliminar cuenta»</b> en la app, se eliminan de forma permanente los datos de copia de seguridad, la cuenta y los créditos.</p>
+  <h2>5. Derechos del usuario y de su representante legal</h2>
+  <ul><li>Puedes solicitar el acceso, la rectificación, la supresión o la suspensión del tratamiento</li><li>Puedes eliminarlos directamente en la app desde <b>Ajustes › Eliminar cuenta</b></li><li>Retirada del consentimiento: dejar de usar el Servicio o eliminar la cuenta</li><li>El representante legal de un menor de 14 años puede ejercer estos derechos</li></ul>
+  <h2>6. Medidas de seguridad</h2>
+  <p>Se aplican cifrado en la transmisión (TLS), control de permisos de acceso, reglas de seguridad del servidor y verificación de la integridad de la app (App Check).</p>
+  <h2>7. Responsable de protección de datos y contacto</h2>
+  <p>Responsable de protección de datos: 주식회사 탑룰 · Contacto: support@tapllul.com</p>
+  <p class="muted">Consultas sobre vulneraciones de datos personales: Centro de Denuncias de Vulneración de Datos Personales de Corea (KISA) (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Modificaciones de la política</h2>
+  <p>Esta política puede modificarse por cambios en la normativa o en el Servicio; las modificaciones se anunciarán en la app o en esta página.</p>
+</div>
+
+<!-- fi -->
+<div data-lang="fi">
+  <h1>Tietosuojakäytäntö</h1>
+  <p class="muted">Tämä on käännös; ristiriitatilanteessa korealainen versio on ensisijainen.</p>
+  <p class="muted">Voimaantulopäivä: 2026-08-15 · Viimeksi päivitetty: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (jäljempänä ”yhtiö”) noudattaa Korean henkilötietojen suojaa koskevaa lakia ja muuta asiaankuuluvaa lainsäädäntöä sekä laatii ja julkaisee tämän tietosuojakäytännön seuraavasti. Tätä käytäntöä sovelletaan mobiilisovellukseen ”MathMaster” (jäljempänä ”palvelu”).</p>
+  <h2>1. Kerättävät henkilötiedot ja keräystapa</h2>
+  <table>
+    <tr><th>Luokka</th><th>Tiedot</th><th>Tapa</th></tr>
+    <tr><td>Pakolliset</td><td>Käyttäjän syöttämät tehtävä- ja ratkaisukuvat sekä teksti</td><td>Käyttäjän syöttämä (kamera/albumi/teksti)</td></tr>
+    <tr><td>Valinnaiset</td><td>Ratkaisun läpikäynnin ääni (muunnetaan tekstiksi laitteella; alkuperäistä ääntä ei lähetetä palvelimelle)</td><td>Käyttäjän tallentama</td></tr>
+    <tr><td>Tili</td><td>Tunnistautumistunniste (UID), sähköpostiosoite, näyttönimi</td><td>Apple/Google-kirjautuminen</td></tr>
+    <tr><td>Automaattiset</td><td>Käyttöloki (pyyntötunniste, taso, aika), krediitit/käyttömäärä, sovelluksen eheystunnus (App Check)</td><td>Luodaan automaattisesti</td></tr>
+  </table>
+  <p class="muted">※ Alle 14-vuotiaat lapset voivat käyttää palvelua vain laillisen edustajansa suostumuksella.</p>
+  <h2>2. Käyttötarkoitukset</h2>
+  <ul><li>Matematiikan ratkaisujen AI-pohjainen arviointi, palaute ja analyysi</li><li>Tehtävässä tarvittavien käsitteiden käsitekartta ja selitykset</li><li>Tilin hallinta sekä opiskelutietojen varmuuskopiointi ja palautus</li><li>Krediittien osto (sovelluksen sisäinen osto) ja palautus sekä ilmaisen käytön rajan hallinta</li><li>Väärinkäytösten estäminen ja sovelluksen eheyden tarkistus</li><li>Yhteydenottoihin vastaaminen ja palvelun kehittäminen</li></ul>
+  <h2>3. Käsittelyn ulkoistaminen ja siirrot ulkomaille</h2>
+  <p><b>🇨🇳 Ilmoitus siirrosta Kiinaan:</b> AI-arviointi, -analyysi ja tehtävien luonti käsitellään kiinalaisen DeepSeek-yhtiön palvelimilla (sijaitsevat Kiinassa), joten syöttämäsi tehtävät ja ratkaisut (kuvat ja teksti) lähetetään Kiinaan. Kiinan henkilötietojen suojaa koskeva järjestelmä poikkeaa Korean järjestelmästä, ja paikalliset viranomaiset voivat Kiinan lain nojalla vaatia tietojen luovuttamista. Huolehdi, ettei kuvissa näy nimiä, koulun nimeä, yhteystietoja tai vastaavia. Palvelu ei näytä mainoksia eikä seuraa käyttäjiä mainostarkoituksessa.</p>
+  <p>AI-arviointia ja -analyysia sekä palvelun ylläpitoa varten käsittely on ulkoistettu alla mainituille tahoille, ja osa tiedoista siirretään ulkomaille. Käyttäjä antaa erillisen suostumuksen ulkomaille siirtoon sovelluksen ensimmäisellä käynnistyskerralla.</p>
+  <table>
+    <tr><th>Vastaanottaja</th><th>Maa</th><th>Tiedot</th><th>Tarkoitus</th><th>Säilytysaika</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Kiina</td><td>Tehtävä- ja ratkaisukuvat sekä teksti</td><td>OCR, arviointi ja analyysi, tehtävien luonti, käsitekartta ja käsitteiden selitykset, tallennettujen läpikäyntien yhteenvedot</td><td>Kunnes tarkoitus on täytetty (hävitetään viipymättä käsittelyn jälkeen)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>Yhdysvallat</td><td>Tehtävien teksti (uusi tehtävä ja aiemmat tehtävät)</td><td>Saman tehtävän tunnistaminen</td><td>Kunnes tarkoitus on täytetty (hävitetään viipymättä käsittelyn jälkeen)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>Yhdysvallat (tietojen tallennus: Soulin alue)</td><td>Tunnistautumis- ja laitetunnisteet, krediitit/käyttömäärä, varmuuskopiotiedot</td><td>Tunnistautuminen, tietokanta ja palvelinsuoritus</td><td>Tilin poistamiseen asti; lokit lain edellyttämän ajan</td></tr>
+  </table>
+  <p>Siirtotapa: salattu siirto tietoverkon kautta palvelua käytettäessä. Sinulla on oikeus kieltäytyä suostumuksesta, mutta tällöin et voi käyttää AI-arviointia.</p>
+  <h2>4. Säilytys ja hävittäminen</h2>
+  <p>Tiedot hävitetään viipymättä, kun niiden käyttötarkoitus on täytetty. Arviointiin käytetyt kuvat ja teksti hävitetään viipymättä käsittelyn jälkeen, ja ylläpitolokit hävitetään asiaankuuluvan lainsäädännön mukaisen säilytysajan jälkeen. Kun valitset sovelluksessa <b>”Poista tili”</b>, varmuuskopiotiedot, tili ja krediitit poistetaan pysyvästi.</p>
+  <h2>5. Käyttäjän ja laillisen edustajan oikeudet</h2>
+  <ul><li>Oikeus pyytää tietojen tarkastamista, oikaisemista, poistamista tai käsittelyn keskeyttämistä</li><li>Voit poistaa tiedot itse sovelluksessa kohdasta <b>Asetukset › Poista tili</b></li><li>Suostumuksen peruuttaminen: lopeta käyttö tai poista tili</li><li>Alle 14-vuotiaan lapsen laillinen edustaja voi käyttää näitä oikeuksia</li></ul>
+  <h2>6. Turvatoimet</h2>
+  <p>Käytössä ovat siirron salaus (TLS), käyttöoikeuksien hallinta, palvelimen tietoturvasäännöt ja sovelluksen eheyden tarkistus (App Check).</p>
+  <h2>7. Tietosuojasta vastaava henkilö ja yhteystiedot</h2>
+  <p>Tietosuojasta vastaava: 주식회사 탑룰 · Yhteystiedot: support@tapllul.com</p>
+  <p class="muted">Henkilötietoloukkauksia koskeva neuvonta: Korean henkilötietoloukkausten ilmoituskeskus (KISA) (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Käytännön muutokset</h2>
+  <p>Tätä käytäntöä voidaan muuttaa lainsäädännön tai palvelun muuttuessa; muutoksista ilmoitetaan sovelluksessa tai tällä sivulla.</p>
+</div>
+
+<!-- fr -->
+<div data-lang="fr">
+  <h1>Politique de confidentialité</h1>
+  <p class="muted">Ceci est une traduction ; en cas de divergence, la version coréenne prévaut.</p>
+  <p class="muted">Date d’entrée en vigueur : 2026-08-15 · Dernière révision : 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (ci-après « la Société ») respecte la loi coréenne sur la protection des informations personnelles (Personal Information Protection Act) ainsi que les autres lois et réglementations applicables, et établit et publie la présente politique de confidentialité comme suit. La présente politique s’applique à l’application mobile « MathMaster » (ci-après « le Service »).</p>
+  <h2>1. Informations personnelles collectées et modes de collecte</h2>
+  <table>
+    <tr><th>Catégorie</th><th>Informations</th><th>Mode de collecte</th></tr>
+    <tr><td>Obligatoire</td><td>Images et textes des exercices et des solutions saisis par l’utilisateur</td><td>Saisie directe (appareil photo/album/texte)</td></tr>
+    <tr><td>Facultatif</td><td>Enregistrement vocal de revue de solution (converti en texte sur l’appareil ; l’enregistrement vocal original n’est pas transmis aux serveurs)</td><td>Enregistrement par l’utilisateur</td></tr>
+    <tr><td>Compte</td><td>Identifiant d’authentification (UID), adresse e-mail, nom d’affichage</td><td>Connexion avec Apple/Google</td></tr>
+    <tr><td>Automatique</td><td>Historique d’utilisation (identifiant de requête, niveau, horodatage), crédits/volume d’utilisation, jeton d’intégrité de l’application (App Check)</td><td>Généré automatiquement</td></tr>
+  </table>
+  <p class="muted">※ Les enfants de moins de 14 ans ne peuvent utiliser le Service qu’avec le consentement de leur représentant légal.</p>
+  <h2>2. Finalités du traitement</h2>
+  <ul><li>Correction, retour et analyse des solutions mathématiques à l’aide de l’IA</li><li>Fourniture de cartes conceptuelles et d’explications des notions nécessaires aux exercices</li><li>Gestion du compte, sauvegarde et restauration des données d’apprentissage</li><li>Achat de crédits (achat intégré), restauration des achats et gestion de la limite d’utilisation gratuite</li><li>Prévention des utilisations frauduleuses et vérification de l’intégrité de l’application</li><li>Réponse aux demandes et amélioration du Service</li></ul>
+  <h2>3. Sous-traitance du traitement et transfert à l’étranger</h2>
+  <p><b>🇨🇳 Avis de transfert vers la Chine :</b> la correction, l’analyse et la création d’exercices par l’IA sont traitées sur les serveurs (situés en Chine) de la société chinoise DeepSeek ; les exercices et solutions que vous saisissez (photos et texte) sont donc transférés vers la Chine. Le régime de protection des informations personnelles de la Chine diffère de celui de la Corée, et les autorités locales peuvent exiger la communication de données conformément au droit chinois. Veillez à ce que votre nom, votre école, vos coordonnées, etc. n’apparaissent pas sur vos photos. Le Service n’affiche pas de publicité et n’effectue aucun suivi à des fins publicitaires.</p>
+  <p>Pour la correction et l’analyse par l’IA ainsi que pour l’exploitation du Service, nous confions le traitement aux destinataires ci-dessous, et une partie des données est transférée à l’étranger. Lors du premier lancement de l’application, l’utilisateur consent séparément au transfert à l’étranger.</p>
+  <table>
+    <tr><th>Destinataire</th><th>Pays</th><th>Informations</th><th>Finalité</th><th>Durée de conservation</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Chine</td><td>Images et textes des exercices et des solutions</td><td>OCR, correction et analyse, création d’exercices, cartes conceptuelles et explications des notions, résumé des revues enregistrées</td><td>Jusqu’à la réalisation de la finalité (suppression sans délai après le traitement)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>États-Unis</td><td>Texte des exercices (nouvel exercice et exercices précédents)</td><td>Détection d’exercices identiques</td><td>Jusqu’à la réalisation de la finalité (suppression sans délai après le traitement)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>États-Unis (stockage des données : région de Séoul)</td><td>Identifiants d’authentification et de l’appareil, crédits/volume d’utilisation, données de sauvegarde</td><td>Authentification, base de données, exécution des serveurs</td><td>Jusqu’à la suppression du compte ; les journaux pendant la durée prévue par la loi</td></tr>
+  </table>
+  <p>Mode de transfert : transmission chiffrée via les réseaux d’information et de communication lors de l’utilisation du Service. Vous avez le droit de refuser votre consentement ; toutefois, sans consentement, la correction par l’IA ne peut pas être utilisée.</p>
+  <h2>4. Conservation et destruction</h2>
+  <p>Les données sont détruites sans délai dès que leur finalité est atteinte. Les images et textes destinés à la correction sont détruits sans délai après le traitement, et les journaux d’exploitation sont détruits à l’expiration de la durée prévue par les lois applicables. Lorsque vous exécutez <b>« Supprimer le compte »</b> dans l’application, les données de sauvegarde, le compte et les crédits sont tous définitivement supprimés.</p>
+  <h2>5. Droits des utilisateurs et des représentants légaux</h2>
+  <ul><li>Droit de demander l’accès, la rectification, la suppression et la suspension du traitement</li><li>Suppression directe dans l’application via <b>Réglages › Supprimer le compte</b></li><li>Retrait du consentement : cesser d’utiliser le Service ou supprimer le compte</li><li>Le représentant légal d’un enfant de moins de 14 ans peut exercer ces droits</li></ul>
+  <h2>6. Mesures de sécurité</h2>
+  <p>Chiffrement des transmissions (TLS), contrôle des droits d’accès, règles de sécurité des serveurs et vérification de l’intégrité de l’application (App Check).</p>
+  <h2>7. Responsable de la protection des informations personnelles et contact</h2>
+  <p>Responsable de la protection : 주식회사 탑룰 · Contact : support@tapllul.com</p>
+  <p class="muted">Conseil en cas d’atteinte aux informations personnelles : Personal Information Infringement Report Center (KISA) (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Modification de la politique</h2>
+  <p>La présente politique peut être révisée en fonction de l’évolution des lois ou du Service ; toute révision sera annoncée dans l’application ou sur cette page.</p>
+</div>
+
+<!-- he -->
+<div data-lang="he" dir="rtl">
+  <h1>מדיניות פרטיות</h1>
+  <p class="muted">זהו תרגום; במקרה של סתירה, הנוסח הקוריאני הוא הקובע.</p>
+  <p class="muted">תאריך תחילה: 2026-08-15 · עדכון אחרון: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (להלן: "החברה") מקיימת את חוק הגנת המידע האישי של קוריאה (Personal Information Protection Act) ואת שאר החוקים הרלוונטיים, וקובעת ומפרסמת את מדיניות הפרטיות שלהלן. מדיניות זו חלה על האפליקציה לנייד "MathMaster" (להלן: "השירות").</p>
+  <h2>1. פרטי המידע האישי הנאספים ואופן האיסוף</h2>
+  <table>
+    <tr><th>סוג</th><th>פרטים</th><th>אופן האיסוף</th></tr>
+    <tr><td>חובה</td><td>תמונות וטקסט של תרגילים ופתרונות שהמשתמש מזין</td><td>הזנה ישירה (צילום/אלבום/טקסט)</td></tr>
+    <tr><td>רשות</td><td>הקלטה קולית לסקירת פתרון (המרה לטקסט במכשיר; ההקלטה המקורית אינה נשלחת לשרת)</td><td>הקלטה ישירה</td></tr>
+    <tr><td>חשבון</td><td>מזהה אימות (UID), כתובת דוא"ל, שם תצוגה</td><td>התחברות עם Apple/Google</td></tr>
+    <tr><td>אוטומטי</td><td>רישומי שימוש (מזהה בקשה, רמה, מועד), קרדיטים/היקף שימוש, אסימון תקינות אפליקציה (App Check)</td><td>נוצר אוטומטית</td></tr>
+  </table>
+  <p class="muted">※ ילדים מתחת לגיל 14 רשאים להשתמש בשירות רק בהסכמת נציגם החוקי.</p>
+  <h2>2. מטרות השימוש</h2>
+  <ul><li>בדיקה, משוב וניתוח של פתרונות מתמטיים מבוססי בינה מלאכותית</li><li>מתן מפות מושגים והסברי מושגים הדרושים לתרגילים</li><li>ניהול חשבון, גיבוי ושחזור של נתוני למידה</li><li>רכישת קרדיטים (רכישה בתוך האפליקציה), שחזור רכישות וניהול מכסת השימוש החינמית</li><li>מניעת שימוש לרעה ואימות תקינות האפליקציה</li><li>מענה לפניות ושיפור השירות</li></ul>
+  <h2>3. מיקור חוץ של העיבוד והעברה לחו"ל</h2>
+  <p><b>🇨🇳 הודעה על העברה לסין:</b> הבדיקה, הניתוח ויצירת התרגילים באמצעות בינה מלאכותית מעובדים בשרתים (הממוקמים בסין) של החברה הסינית DeepSeek, ולכן התרגילים והפתרונות שהזנת (תמונות וטקסט) מועברים לסין. מערך הגנת המידע האישי בסין שונה מזה של קוריאה, ולפי הדין הסיני רשויות מקומיות עשויות לדרוש מסירת נתונים. אנא הקפד/י שלא יופיעו בתמונות שם, בית ספר, פרטי קשר וכדומה. שירות זה אינו מציג פרסומות ואינו מבצע מעקב למטרות פרסום.</p>
+  <p>לצורך בדיקה וניתוח באמצעות בינה מלאכותית ולצורך תפעול השירות, אנו מוסרים את העיבוד לגורמים שלהלן, וחלק מהמידע מועבר לחו"ל. המשתמש נותן הסכמה נפרדת להעברה לחו"ל בהפעלה הראשונה של האפליקציה.</p>
+  <table>
+    <tr><th>מקבל המידע</th><th>מדינה</th><th>פרטים</th><th>מטרה</th><th>תקופת שמירה</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>סין</td><td>תמונות וטקסט של תרגילים ופתרונות</td><td>OCR, בדיקה וניתוח, יצירת תרגילים, מפות מושגים והסברי מושגים, סיכום סקירות מוקלטות</td><td>עד להשגת המטרה (נמחק ללא דיחוי לאחר העיבוד)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>ארצות הברית</td><td>טקסט התרגיל (תרגיל חדש ותרגילים קודמים)</td><td>קביעה אם מדובר באותו תרגיל</td><td>עד להשגת המטרה (נמחק ללא דיחוי לאחר העיבוד)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>ארצות הברית (אחסון נתונים: אזור סיאול)</td><td>מזהי אימות ומכשיר, קרדיטים/היקף שימוש, נתוני גיבוי</td><td>אימות, מסד נתונים, הרצת שרת</td><td>עד למחיקת החשבון; רישומי מערכת - לתקופה הקבועה בחוק</td></tr>
+  </table>
+  <p>אופן ההעברה: שידור מוצפן ברשת התקשורת בעת השימוש בשירות. עומדת לך הזכות שלא להסכים, אך ללא הסכמה לא ניתן להשתמש בבדיקה באמצעות בינה מלאכותית.</p>
+  <h2>4. שמירה ומחיקה</h2>
+  <p>המידע נמחק ללא דיחוי עם השגת המטרה. תמונות וטקסט לבדיקה נמחקים ללא דיחוי לאחר העיבוד, ורישומי התפעול נמחקים בתום התקופה הקבועה בחוקים הרלוונטיים. בעת ביצוע <b>"מחיקת חשבון"</b> באפליקציה, נתוני הגיבוי, החשבון והקרדיטים נמחקים כולם לצמיתות.</p>
+  <h2>5. זכויות המשתמש והנציג החוקי</h2>
+  <ul><li>ניתן לבקש עיון, תיקון, מחיקה והפסקת עיבוד</li><li>ניתן למחוק ישירות דרך <b>הגדרות › מחיקת חשבון</b> באפליקציה</li><li>ביטול הסכמה: הפסקת השימוש או מחיקת החשבון</li><li>הנציג החוקי של ילד מתחת לגיל 14 רשאי לממש את הזכויות</li></ul>
+  <h2>6. אמצעי אבטחה</h2>
+  <p>הצפנת תעבורה (TLS), בקרת הרשאות גישה, כללי אבטחה בשרת, ואימות תקינות האפליקציה (App Check).</p>
+  <h2>7. האחראי על הגנת המידע האישי ופרטי קשר</h2>
+  <p>האחראי על הגנת המידע: 주식회사 탑룰 · יצירת קשר: support@tapllul.com</p>
+  <p class="muted">ייעוץ בנושא פגיעה במידע אישי: המרכז לדיווח על פגיעה במידע אישי (KISA) (privacy.kisa.or.kr / 118)</p>
+  <h2>8. שינויים במדיניות</h2>
+  <p>מדיניות זו עשויה להשתנות בעקבות שינויים בחוק או בשירות; במקרה של שינוי תימסר הודעה באפליקציה או בעמוד זה.</p>
+</div>
+
+<!-- hr -->
+<div data-lang="hr">
+  <h1>Pravila privatnosti</h1>
+  <p class="muted">Ovo je prijevod; u slučaju neslaganja mjerodavna je korejska verzija.</p>
+  <p class="muted">Datum stupanja na snagu: 2026-08-15 · Posljednja izmjena: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (u daljnjem tekstu: „Društvo”) poštuje „Zakon o zaštiti osobnih podataka” Republike Koreje i druge mjerodavne propise te ovim utvrđuje i objavljuje sljedeća Pravila privatnosti. Ova Pravila primjenjuju se na mobilnu aplikaciju „MathMaster” (u daljnjem tekstu: „Usluga”).</p>
+  <h2>1. Vrste osobnih podataka koje prikupljamo i način prikupljanja</h2>
+  <table>
+    <tr><th>Kategorija</th><th>Podaci</th><th>Način</th></tr>
+    <tr><td>Obavezno</td><td>Slike i tekst zadataka i rješenja koje unese korisnik</td><td>Izravan unos (fotoaparat/album/tekst)</td></tr>
+    <tr><td>Neobavezno</td><td>Glasovni zapis pregleda rješenja (pretvara se u tekst na uređaju; izvorni zvuk ne šalje se na poslužitelj)</td><td>Izravno snimanje</td></tr>
+    <tr><td>Račun</td><td>Identifikator za autentifikaciju (UID), e-adresa, prikazno ime</td><td>Prijava putem Applea/Googlea</td></tr>
+    <tr><td>Automatski</td><td>Zapisi o korištenju (identifikator zahtjeva, razina, vrijeme), krediti/potrošnja, token cjelovitosti aplikacije (App Check)</td><td>Automatski generirano</td></tr>
+  </table>
+  <p class="muted">※ Djeca mlađa od 14 godina smiju koristiti Uslugu samo uz privolu zakonskog zastupnika.</p>
+  <h2>2. Svrha korištenja</h2>
+  <ul><li>Ocjenjivanje, povratne informacije i analiza matematičkih rješenja pomoću AI-ja</li><li>Pružanje mape pojmova i objašnjenja pojmova potrebnih za zadatak</li><li>Upravljanje računom, sigurnosno kopiranje i vraćanje podataka o učenju</li><li>Kupnja kredita (kupnja unutar aplikacije), vraćanje kupnji i upravljanje ograničenjem besplatnog korištenja</li><li>Sprječavanje zlouporabe i provjera cjelovitosti aplikacije</li><li>Odgovaranje na upite i poboljšanje Usluge</li></ul>
+  <h2>3. Povjeravanje obrade i prijenos u inozemstvo</h2>
+  <p><b>🇨🇳 Obavijest o prijenosu u Kinu:</b> AI ocjenjivanje, analiza i izrada zadataka obrađuju se na poslužiteljima kineske tvrtke DeepSeek (smještenima u Kini), pa se zadaci i rješenja koje uneseš (fotografije i tekst) šalju u Kinu. Sustav zaštite osobnih podataka u Kini razlikuje se od onoga u Koreji, a lokalna tijela mogu na temelju kineskih propisa zatražiti pristup podacima. Pazi da se na fotografijama ne vide ime, škola, kontakt podaci i slično. Usluga ne prikazuje oglase i ne provodi praćenje u oglašivačke svrhe.</p>
+  <p>Radi AI ocjenjivanja i analize te rada Usluge obradu povjeravamo dolje navedenim primateljima, a dio podataka prenosi se u inozemstvo. Korisnik pri prvom pokretanju aplikacije daje zasebnu privolu za prijenos u inozemstvo.</p>
+  <table>
+    <tr><th>Primatelj</th><th>Država</th><th>Podaci</th><th>Svrha</th><th>Razdoblje čuvanja</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Kina</td><td>Slike i tekst zadataka i rješenja</td><td>OCR, ocjenjivanje i analiza, izrada zadataka, mapa pojmova i objašnjenja pojmova, sažetak snimljenog pregleda</td><td>Do ostvarenja svrhe (bez odgode brisanje nakon obrade)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>SAD</td><td>Tekst zadatka (novi i prethodni zadaci)</td><td>Utvrđivanje istog zadatka</td><td>Do ostvarenja svrhe (bez odgode brisanje nakon obrade)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>SAD (pohrana podataka: regija Seoul)</td><td>Identifikatori za autentifikaciju i uređaj, krediti/potrošnja, sigurnosne kopije</td><td>Autentifikacija, baza podataka, izvršavanje na poslužitelju</td><td>Do brisanja računa; zapisi tijekom zakonski propisanog razdoblja</td></tr>
+  </table>
+  <p>Način prijenosa: šifrirani prijenos putem komunikacijske mreže tijekom korištenja Usluge. Imaš pravo ne dati privolu, ali u tom slučaju ne možeš koristiti AI ocjenjivanje.</p>
+  <h2>4. Čuvanje i brisanje</h2>
+  <p>Podatke brišemo bez odgode nakon ostvarenja svrhe. Slike i tekst za ocjenjivanje brišu se bez odgode nakon obrade, a operativni zapisi brišu se nakon isteka razdoblja propisanog mjerodavnim zakonima. Pokretanjem opcije <b>„Izbriši račun”</b> u aplikaciji trajno se brišu sigurnosne kopije, račun i krediti.</p>
+  <h2>5. Prava korisnika i zakonskog zastupnika</h2>
+  <ul><li>Možeš zatražiti uvid, ispravak, brisanje ili ograničenje obrade</li><li>Podatke možeš sam/a izbrisati u aplikaciji putem <b>Postavke › Izbriši račun</b></li><li>Povlačenje privole: prestanak korištenja ili brisanje računa</li><li>Zakonski zastupnik djeteta mlađeg od 14 godina može ostvarivati ta prava</li></ul>
+  <h2>6. Mjere za osiguranje sigurnosti</h2>
+  <p>Primjenjujemo šifriranje prijenosa (TLS), kontrolu prava pristupa, sigurnosna pravila na poslužitelju i provjeru cjelovitosti aplikacije (App Check).</p>
+  <h2>7. Službenik za zaštitu osobnih podataka i kontakt</h2>
+  <p>Odgovorna osoba: 주식회사 탑룰 · Kontakt: support@tapllul.com</p>
+  <p class="muted">Savjetovanje o povredi osobnih podataka: Centar za prijavu povreda osobnih podataka (KISA) (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Izmjene Pravila</h2>
+  <p>Pravila se mogu mijenjati u skladu s izmjenama propisa ili Usluge, a o izmjenama obavještavamo u aplikaciji ili na ovoj stranici.</p>
+</div>
+
+<!-- hu -->
+<div data-lang="hu">
+  <h1>Adatkezelési tájékoztató</h1>
+  <p class="muted">Ez egy fordítás; eltérés esetén a koreai nyelvű változat az irányadó.</p>
+  <p class="muted">Hatálybalépés: 2026-08-15 · Utolsó módosítás: 2026-12-07</p>
+  <p>A 주식회사 탑룰 (Tapllul Inc.) (a továbbiakban: „Társaság”) betartja a Koreai Köztársaság személyes adatok védelméről szóló törvényét és a kapcsolódó jogszabályokat, és az alábbiak szerint állapítja meg és teszi közzé adatkezelési tájékoztatóját. E tájékoztató a „MathMaster” mobilalkalmazásra (a továbbiakban: „Szolgáltatás”) vonatkozik.</p>
+  <h2>1. A gyűjtött személyes adatok köre és a gyűjtés módja</h2>
+  <table>
+    <tr><th>Kategória</th><th>Adatok</th><th>Mód</th></tr>
+    <tr><td>Kötelező</td><td>A felhasználó által bevitt feladat- és megoldásképek, valamint szövegek</td><td>Közvetlen bevitel (fényképezés/album/szöveg)</td></tr>
+    <tr><td>Választható</td><td>Megoldás-áttekintő hangfelvétel (szöveggé alakítás az eszközön; az eredeti hang nem kerül a szerverre)</td><td>Közvetlen felvétel</td></tr>
+    <tr><td>Fiók</td><td>Hitelesítési azonosító (UID), e-mail-cím, megjelenített név</td><td>Apple/Google bejelentkezés</td></tr>
+    <tr><td>Automatikus</td><td>Használati napló (kérésazonosító, szint, időpont), kreditek/felhasználás, alkalmazásintegritási token (App Check)</td><td>Automatikusan generált</td></tr>
+  </table>
+  <p class="muted">※ 14 év alatti gyermekek a Szolgáltatást csak törvényes képviselőjük hozzájárulásával használhatják.</p>
+  <h2>2. Az adatkezelés célja</h2>
+  <ul><li>Matematikai megoldások AI-alapú javítása, visszajelzés és elemzés</li><li>A feladathoz szükséges fogalomtérkép és fogalommagyarázatok biztosítása</li><li>Fiókkezelés, a tanulási adatok biztonsági mentése és visszaállítása</li><li>Kreditvásárlás (alkalmazáson belüli vásárlás), visszaállítás és az ingyenes használati keret kezelése</li><li>Visszaélések megelőzése és az alkalmazás integritásának ellenőrzése</li><li>Megkeresések kezelése és a Szolgáltatás fejlesztése</li></ul>
+  <h2>3. Adatfeldolgozó igénybevétele és külföldre történő továbbítás</h2>
+  <p><b>🇨🇳 Tájékoztatás a Kínába történő továbbításról:</b> Az AI-javítást, -elemzést és -feladatkészítést a kínai DeepSeek vállalat (Kínában található) szerverei végzik, ezért az általad bevitt feladatok és megoldások (fotó és szöveg) Kínába kerülnek. Kína adatvédelmi rendszere eltér a koreaitól, és a kínai jogszabályok alapján a helyi hatóságok adatszolgáltatást kérhetnek. Ügyelj arra, hogy a fotókon ne látszódjon neved, iskolád, elérhetőséged stb. A Szolgáltatás nem jelenít meg hirdetéseket, és nem végez hirdetési célú követést.</p>
+  <p>Az AI-javítás és -elemzés, valamint a Szolgáltatás működtetése érdekében az adatkezelést az alábbiakra bízzuk, és az adatok egy része külföldre kerül. A felhasználó az alkalmazás első indításakor külön hozzájárul a külföldre történő továbbításhoz.</p>
+  <table>
+    <tr><th>Címzett</th><th>Ország</th><th>Adatok</th><th>Cél</th><th>Megőrzési idő</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Kína</td><td>Feladat- és megoldásképek, valamint szövegek</td><td>OCR, javítás és elemzés, feladatkészítés, fogalomtérkép és fogalommagyarázat, hangfelvételes áttekintés összefoglalása</td><td>A cél teljesüléséig (a feldolgozás után haladéktalanul törölve)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>Egyesült Államok</td><td>Feladatszöveg (új és korábbi feladatok)</td><td>Azonos feladatok felismerése</td><td>A cél teljesüléséig (a feldolgozás után haladéktalanul törölve)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>Egyesült Államok (adattárolás: szöuli régió)</td><td>Hitelesítési és eszközazonosítók, kreditek/felhasználás, biztonsági mentések</td><td>Hitelesítés, adatbázis, szerveroldali futtatás</td><td>A fiók törléséig; a naplók a jogszabályban előírt ideig</td></tr>
+  </table>
+  <p>A továbbítás módja: a Szolgáltatás használatakor titkosított átvitel hírközlő hálózaton keresztül. Jogod van a hozzájárulás megtagadásához, ebben az esetben azonban az AI-javítás nem használható.</p>
+  <h2>4. Megőrzés és törlés</h2>
+  <p>A cél teljesülése után az adatokat haladéktalanul töröljük. A javításhoz használt képeket és szövegeket a feldolgozás után haladéktalanul töröljük, az üzemeltetési naplókat a vonatkozó jogszabályokban előírt idő elteltével töröljük. Az alkalmazásban a <b>„Fiók törlése”</b> funkció a biztonsági mentéseket, a fiókot és a krediteket véglegesen törli.</p>
+  <h2>5. A felhasználó és a törvényes képviselő jogai</h2>
+  <ul><li>Kérhető a hozzáférés, helyesbítés, törlés és az adatkezelés korlátozása</li><li>Közvetlenül törölhetsz az alkalmazásban: <b>Beállítások › Fiók törlése</b></li><li>A hozzájárulás visszavonása: a használat abbahagyása vagy a fiók törlése</li><li>14 év alatti gyermek törvényes képviselője gyakorolhatja ezeket a jogokat</li></ul>
+  <h2>6. Biztonsági intézkedések</h2>
+  <p>Titkosított átvitel (TLS), hozzáférés-szabályozás, szerveroldali biztonsági szabályok és alkalmazásintegritás-ellenőrzés (App Check).</p>
+  <h2>7. Adatvédelmi felelős és elérhetőség</h2>
+  <p>Adatvédelmi felelős: 주식회사 탑룰 · Elérhetőség: support@tapllul.com</p>
+  <p class="muted">Tanácsadás személyes adatokkal kapcsolatos jogsértés esetén: a KISA Adatvédelmi Jogsértés-bejelentő Központja (privacy.kisa.or.kr / 118)</p>
+  <h2>8. A tájékoztató módosítása</h2>
+  <p>A tájékoztató a jogszabályok vagy a Szolgáltatás változása miatt módosulhat; a módosításokról az alkalmazásban vagy ezen az oldalon adunk tájékoztatást.</p>
+</div>
+
+<!-- id -->
+<div data-lang="id">
+  <h1>Kebijakan Privasi</h1>
+  <p class="muted">Ini adalah terjemahan; jika terdapat perbedaan, versi bahasa Korea yang berlaku.</p>
+  <p class="muted">Tanggal berlaku: 2026-08-15 · Terakhir diperbarui: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (selanjutnya disebut “Perusahaan”) mematuhi Undang-Undang Perlindungan Informasi Pribadi Korea dan peraturan terkait lainnya, serta menetapkan dan mengumumkan Kebijakan Privasi berikut. Kebijakan ini berlaku untuk aplikasi seluler “MathMaster” (selanjutnya disebut “Layanan”).</p>
+  <h2>1. Informasi Pribadi yang Dikumpulkan dan Cara Pengumpulannya</h2>
+  <table>
+    <tr><th>Kategori</th><th>Item</th><th>Cara</th></tr>
+    <tr><td>Wajib</td><td>Gambar dan teks soal serta penyelesaian yang dimasukkan pengguna</td><td>Input langsung (kamera/album/teks)</td></tr>
+    <tr><td>Opsional</td><td>Suara ulasan penyelesaian (diubah menjadi teks di perangkat; rekaman suara asli tidak dikirim ke server)</td><td>Rekaman langsung</td></tr>
+    <tr><td>Akun</td><td>Pengenal autentikasi (UID), email, nama tampilan</td><td>Login Apple/Google</td></tr>
+    <tr><td>Otomatis</td><td>Catatan penggunaan (pengenal permintaan, tingkat, waktu), kredit/penggunaan, token integritas aplikasi (App Check)</td><td>Dibuat otomatis</td></tr>
+  </table>
+  <p class="muted">※ Anak di bawah usia 14 tahun hanya dapat menggunakan Layanan dengan persetujuan wali yang sah.</p>
+  <h2>2. Tujuan Penggunaan</h2>
+  <ul><li>Penilaian, umpan balik, dan analisis penyelesaian matematika berbasis AI</li><li>Penyediaan peta konsep dan penjelasan konsep yang diperlukan untuk soal</li><li>Pengelolaan akun, pencadangan dan pemulihan data belajar</li><li>Pembelian kredit (pembelian dalam aplikasi), pemulihan, dan pengelolaan batas penggunaan gratis</li><li>Pencegahan penyalahgunaan dan verifikasi integritas aplikasi</li><li>Penanganan pertanyaan dan peningkatan Layanan</li></ul>
+  <h2>3. Penyerahan Pemrosesan dan Transfer ke Luar Negeri</h2>
+  <p><b>🇨🇳 Pemberitahuan transfer ke Tiongkok:</b> Penilaian, analisis, dan pembuatan soal oleh AI diproses di server milik DeepSeek, perusahaan Tiongkok (berlokasi di Tiongkok), sehingga soal dan penyelesaian yang kamu masukkan (foto dan teks) dikirim ke Tiongkok. Sistem perlindungan data pribadi Tiongkok berbeda dengan Korea, dan otoritas setempat dapat meminta penyerahan data berdasarkan hukum Tiongkok. Pastikan nama, sekolah, kontak, dan sejenisnya tidak terlihat di foto. Layanan ini tidak menampilkan iklan dan tidak melakukan pelacakan untuk tujuan iklan.</p>
+  <p>Untuk penilaian dan analisis AI serta pengoperasian Layanan, kami menyerahkan pemrosesan kepada pihak-pihak di bawah ini, dan sebagian data ditransfer ke luar negeri. Pengguna memberikan persetujuan terpisah atas transfer ke luar negeri saat pertama kali menjalankan aplikasi.</p>
+  <table>
+    <tr><th>Penerima</th><th>Negara</th><th>Item</th><th>Tujuan</th><th>Masa penyimpanan</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Tiongkok</td><td>Gambar dan teks soal serta penyelesaian</td><td>OCR, penilaian dan analisis, pembuatan soal, peta konsep dan penjelasan konsep, ringkasan ulasan rekaman</td><td>Hingga tujuan tercapai (dimusnahkan segera setelah diproses)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>Amerika Serikat</td><td>Teks soal (soal baru dan soal sebelumnya)</td><td>Penentuan soal yang sama</td><td>Hingga tujuan tercapai (dimusnahkan segera setelah diproses)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>Amerika Serikat (penyimpanan data: wilayah Seoul)</td><td>Pengenal autentikasi dan perangkat, kredit/penggunaan, data cadangan</td><td>Autentikasi, basis data, eksekusi server</td><td>Hingga akun dihapus; log selama jangka waktu yang ditetapkan hukum</td></tr>
+  </table>
+  <p>Cara transfer: transmisi terenkripsi melalui jaringan komunikasi saat menggunakan Layanan. Kamu berhak untuk tidak memberikan persetujuan, tetapi tanpa persetujuan penilaian AI tidak dapat digunakan.</p>
+  <h2>4. Penyimpanan dan Pemusnahan</h2>
+  <p>Data dimusnahkan segera setelah tujuannya tercapai. Gambar dan teks untuk penilaian dimusnahkan segera setelah diproses, dan log operasional dimusnahkan setelah jangka waktu yang ditetapkan peraturan terkait. Menjalankan <b>‘Hapus Akun’</b> di aplikasi akan menghapus data cadangan, akun, dan kredit secara permanen.</p>
+  <h2>5. Hak Pengguna dan Wali yang Sah</h2>
+  <ul><li>Dapat meminta akses, perbaikan, penghapusan, atau penghentian pemrosesan</li><li>Dapat menghapus sendiri melalui <b>Pengaturan › Hapus Akun</b> di aplikasi</li><li>Penarikan persetujuan: berhenti menggunakan atau menghapus akun</li><li>Wali yang sah dari anak di bawah 14 tahun dapat menggunakan hak-hak ini</li></ul>
+  <h2>6. Langkah Pengamanan</h2>
+  <p>Enkripsi transmisi (TLS), kontrol hak akses, aturan keamanan server, dan verifikasi integritas aplikasi (App Check).</p>
+  <h2>7. Penanggung Jawab Perlindungan Informasi Pribadi dan Kontak</h2>
+  <p>Penanggung jawab: 주식회사 탑룰 · Kontak: support@tapllul.com</p>
+  <p class="muted">Konsultasi pelanggaran informasi pribadi: Pusat Pelaporan Pelanggaran Informasi Pribadi KISA (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Perubahan Kebijakan</h2>
+  <p>Kebijakan ini dapat diubah sesuai perubahan peraturan atau Layanan, dan setiap perubahan akan diumumkan di aplikasi atau di halaman ini.</p>
+</div>
+
+<!-- it -->
+<div data-lang="it">
+  <h1>Informativa sulla privacy</h1>
+  <p class="muted">Questa è una traduzione: in caso di discrepanze prevale la versione coreana.</p>
+  <p class="muted">Data di entrata in vigore: 2026-08-15 · Ultimo aggiornamento: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (di seguito la “Società”) rispetta la Legge coreana sulla protezione dei dati personali (Personal Information Protection Act) e le altre normative applicabili, e stabilisce e rende pubblica la presente informativa sulla privacy come segue. La presente informativa si applica all'applicazione mobile “MathMaster” (di seguito il “Servizio”).</p>
+  <h2>1. Dati personali raccolti e modalità di raccolta</h2>
+  <table>
+    <tr><th>Categoria</th><th>Dati</th><th>Modalità</th></tr>
+    <tr><td>Obbligatori</td><td>Immagini e testi dei problemi e delle soluzioni inseriti dall'utente</td><td>Inserimento diretto (fotocamera/album/testo)</td></tr>
+    <tr><td>Facoltativi</td><td>Audio di revisione della soluzione (trascritto in testo sul dispositivo; l'audio originale non viene inviato al server)</td><td>Registrazione diretta</td></tr>
+    <tr><td>Account</td><td>Identificativo di autenticazione (UID), e-mail, nome visualizzato</td><td>Accesso con Apple/Google</td></tr>
+    <tr><td>Automatici</td><td>Registri di utilizzo (identificativo della richiesta, livello, ora), crediti/utilizzo, token di integrità dell'app (App Check)</td><td>Generati automaticamente</td></tr>
+  </table>
+  <p class="muted">※ I minori di 14 anni possono usare il Servizio solo con il consenso del rappresentante legale.</p>
+  <h2>2. Finalità del trattamento</h2>
+  <ul><li>Correzione, feedback e analisi delle soluzioni di matematica basati sull'AI</li><li>Mappe dei concetti e spiegazioni dei concetti necessari per i problemi</li><li>Gestione dell'account, backup e ripristino dei dati di studio</li><li>Acquisto (acquisto in-app) e ripristino dei crediti e gestione del limite di utilizzo gratuito</li><li>Prevenzione degli abusi e verifica dell'integrità dell'app</li><li>Risposta alle richieste di assistenza e miglioramento del Servizio</li></ul>
+  <h2>3. Affidamento del trattamento e trasferimento all'estero</h2>
+  <p><b>🇨🇳 Avviso di trasferimento in Cina:</b> la correzione, l'analisi e la creazione di problemi con l'AI vengono elaborate sui server (situati in Cina) dell'azienda cinese DeepSeek; pertanto i problemi e le soluzioni che inserisci (foto e testo) vengono inviati in Cina. Il sistema di protezione dei dati personali della Cina è diverso da quello della Corea e, in base alla legge cinese, le autorità locali possono richiedere la comunicazione dei dati. Fai in modo che nelle foto non compaiano nome, scuola, recapiti o simili. Il Servizio non mostra pubblicità e non effettua tracciamento a fini pubblicitari.</p>
+  <p>Per la correzione e l'analisi con AI e per il funzionamento del Servizio, il trattamento è affidato ai soggetti indicati di seguito e in parte comporta un trasferimento all'estero. Al primo avvio dell'app l'utente presta un consenso separato al trasferimento all'estero.</p>
+  <table>
+    <tr><th>Destinatario</th><th>Paese</th><th>Dati</th><th>Finalità</th><th>Periodo di conservazione</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Cina</td><td>Immagini e testi dei problemi e delle soluzioni</td><td>OCR, correzione e analisi, creazione di problemi, mappe dei concetti e spiegazioni dei concetti, riassunto delle revisioni registrate</td><td>Fino al raggiungimento della finalità (distrutti senza ritardo dopo il trattamento)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>Stati Uniti</td><td>Testo dei problemi (problema nuovo e problemi precedenti)</td><td>Verifica se si tratta dello stesso problema</td><td>Fino al raggiungimento della finalità (distrutti senza ritardo dopo il trattamento)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>Stati Uniti (archiviazione dei dati: regione di Seul)</td><td>Identificativi di autenticazione e del dispositivo, crediti/utilizzo, dati di backup</td><td>Autenticazione, database, esecuzione lato server</td><td>Fino all'eliminazione dell'account; i registri per il periodo previsto dalla legge</td></tr>
+  </table>
+  <p>Modalità di trasferimento: trasmissione cifrata tramite rete di comunicazione durante l'uso del Servizio. Hai il diritto di non acconsentire, ma senza il consenso non potrai usare la correzione con AI.</p>
+  <h2>4. Conservazione e distruzione</h2>
+  <p>I dati vengono distrutti senza ritardo al raggiungimento della finalità. Le immagini e i testi per la correzione vengono distrutti senza ritardo dopo il trattamento, mentre i registri operativi vengono distrutti al termine del periodo previsto dalle leggi applicabili. Eseguendo <b>‘Elimina account’</b> nell'app, i dati di backup, l'account e i crediti vengono eliminati definitivamente.</p>
+  <h2>5. Diritti dell'utente e del rappresentante legale</h2>
+  <ul><li>Puoi chiedere l'accesso, la rettifica, la cancellazione o la sospensione del trattamento</li><li>Puoi eliminare i dati direttamente da <b>Impostazioni › Elimina account</b> nell'app</li><li>Revoca del consenso: interrompendo l'uso o eliminando l'account</li><li>Il rappresentante legale di un minore di 14 anni può esercitare questi diritti</li></ul>
+  <h2>6. Misure di sicurezza</h2>
+  <p>Cifratura in transito (TLS), controllo dei permessi di accesso, regole di sicurezza del server e verifica dell'integrità dell'app (App Check).</p>
+  <h2>7. Responsabile della protezione dei dati personali e contatti</h2>
+  <p>Responsabile della protezione dei dati: 주식회사 탑룰 · Contatto: support@tapllul.com</p>
+  <p class="muted">Consulenza su violazioni dei dati personali: Personal Information Infringement Report Center della KISA (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Modifiche all'informativa</h2>
+  <p>La presente informativa può essere modificata in seguito a cambiamenti normativi o del Servizio; in tal caso le modifiche verranno comunicate nell'app o su questa pagina.</p>
+</div>
+
+<!-- ms -->
+<div data-lang="ms">
+  <h1>Dasar Privasi</h1>
+  <p class="muted">Ini ialah terjemahan; sekiranya terdapat percanggahan, versi bahasa Korea akan diguna pakai.</p>
+  <p class="muted">Tarikh berkuat kuasa: 2026-08-15 · Kemas kini terakhir: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (selepas ini “Syarikat”) mematuhi Akta Perlindungan Maklumat Peribadi Korea (Personal Information Protection Act) dan undang-undang lain yang berkaitan, serta menetapkan dan menerbitkan Dasar Privasi ini seperti berikut. Dasar ini terpakai kepada aplikasi mudah alih “MathMaster” (selepas ini “Perkhidmatan”).</p>
+  <h2>1. Maklumat peribadi yang dikumpul dan cara pengumpulan</h2>
+  <table>
+    <tr><th>Kategori</th><th>Butiran</th><th>Cara</th></tr>
+    <tr><td>Wajib</td><td>Imej dan teks soalan serta jawapan yang dimasukkan oleh pengguna</td><td>Input terus (kamera/album/teks)</td></tr>
+    <tr><td>Pilihan</td><td>Audio ulasan jawapan (ditukar kepada teks dalam peranti; audio asal tidak dihantar ke pelayan)</td><td>Rakaman terus</td></tr>
+    <tr><td>Akaun</td><td>Pengecam pengesahan (UID), e-mel, nama paparan</td><td>Log masuk Apple/Google</td></tr>
+    <tr><td>Automatik</td><td>Rekod penggunaan (pengecam permintaan, peringkat, masa), kredit/penggunaan, token integriti aplikasi (App Check)</td><td>Dijana secara automatik</td></tr>
+  </table>
+  <p class="muted">※ Kanak-kanak di bawah umur 14 tahun hanya boleh menggunakan Perkhidmatan dengan persetujuan wakil sah mereka.</p>
+  <h2>2. Tujuan penggunaan</h2>
+  <ul><li>Penggredan, maklum balas dan analisis jawapan matematik berasaskan AI</li><li>Menyediakan peta konsep dan penerangan konsep yang diperlukan untuk soalan</li><li>Pengurusan akaun, sandaran dan pemulihan data pembelajaran</li><li>Pembelian kredit (pembelian dalam aplikasi), pemulihan dan pengurusan had penggunaan percuma</li><li>Pencegahan penyalahgunaan dan pengesahan integriti aplikasi</li><li>Menjawab pertanyaan dan menambah baik perkhidmatan</li></ul>
+  <h2>3. Pengamanahan pemprosesan dan pemindahan ke luar negara</h2>
+  <p><b>🇨🇳 Notis pemindahan ke China:</b> Penggredan, analisis dan pembuatan soalan dengan AI diproses pada pelayan (terletak di China) milik syarikat China, DeepSeek; oleh itu soalan dan jawapan yang anda masukkan (foto dan teks) dihantar ke China. Sistem perlindungan maklumat peribadi China berbeza daripada Korea, dan pihak berkuasa tempatan boleh meminta data diserahkan menurut undang-undang China. Pastikan nama, sekolah, maklumat hubungan dan seumpamanya tidak terakam dalam foto. Perkhidmatan ini tidak memaparkan iklan dan tidak melakukan penjejakan untuk tujuan pengiklanan.</p>
+  <p>Untuk penggredan dan analisis AI serta operasi Perkhidmatan, pemprosesan diamanahkan seperti di bawah dan sebahagiannya dipindahkan ke luar negara. Pengguna memberikan persetujuan berasingan untuk pemindahan ke luar negara semasa pelancaran pertama aplikasi.</p>
+  <table>
+    <tr><th>Penerima</th><th>Negara</th><th>Butiran</th><th>Tujuan</th><th>Tempoh penyimpanan</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>China</td><td>Imej dan teks soalan serta jawapan</td><td>OCR, penggredan dan analisis, pembuatan soalan, peta konsep dan penerangan konsep, ringkasan ulasan rakaman</td><td>Sehingga tujuan dicapai (dimusnahkan tanpa berlengah selepas pemprosesan)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>Amerika Syarikat</td><td>Teks soalan (soalan baharu dan soalan terdahulu)</td><td>Menentukan sama ada soalan adalah sama</td><td>Sehingga tujuan dicapai (dimusnahkan tanpa berlengah selepas pemprosesan)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>Amerika Syarikat (storan data: rantau Seoul)</td><td>Pengecam pengesahan dan peranti, kredit/penggunaan, data sandaran</td><td>Pengesahan, pangkalan data, pelaksanaan pelayan</td><td>Sehingga akaun dipadam; log mengikut tempoh yang ditetapkan oleh undang-undang</td></tr>
+  </table>
+  <p>Cara pemindahan: dihantar secara tersulit melalui rangkaian komunikasi semasa menggunakan Perkhidmatan. Anda berhak untuk tidak bersetuju, tetapi tanpa persetujuan, penggredan AI tidak boleh digunakan.</p>
+  <h2>4. Penyimpanan dan pemusnahan</h2>
+  <p>Data dimusnahkan tanpa berlengah apabila tujuannya dicapai. Imej dan teks untuk penggredan dimusnahkan tanpa berlengah selepas pemprosesan, manakala log operasi dimusnahkan selepas tempoh yang ditetapkan oleh undang-undang berkaitan. Apabila anda menjalankan <b>‘Padam Akaun’</b> dalam aplikasi, data sandaran, akaun dan kredit anda akan dipadam secara kekal.</p>
+  <h2>5. Hak pengguna dan wakil sah</h2>
+  <ul><li>Boleh meminta akses, pembetulan, pemadaman atau penggantungan pemprosesan</li><li>Boleh memadam sendiri melalui <b>Tetapan › Padam Akaun</b> dalam aplikasi</li><li>Penarikan balik persetujuan: dengan menghentikan penggunaan atau memadam akaun</li><li>Wakil sah kanak-kanak di bawah umur 14 tahun boleh melaksanakan hak-hak ini</li></ul>
+  <h2>6. Langkah keselamatan</h2>
+  <p>Penyulitan semasa penghantaran (TLS), kawalan hak akses, peraturan keselamatan pelayan dan pengesahan integriti aplikasi (App Check) digunakan.</p>
+  <h2>7. Pegawai perlindungan maklumat peribadi dan hubungan</h2>
+  <p>Pegawai perlindungan: 주식회사 탑룰 · Hubungi: support@tapllul.com</p>
+  <p class="muted">Khidmat nasihat pelanggaran maklumat peribadi: Personal Information Infringement Report Center, KISA (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Perubahan dasar</h2>
+  <p>Dasar ini boleh dipinda berikutan perubahan undang-undang atau Perkhidmatan, dan sebarang pindaan akan dimaklumkan dalam aplikasi atau di halaman ini.</p>
+</div>
+
+<!-- nb -->
+<div data-lang="nb">
+  <h1>Personvernerklæring</h1>
+  <p class="muted">Dette er en oversettelse. Ved avvik gjelder den koreanske versjonen.</p>
+  <p class="muted">Gjelder fra: 2026-08-15 · Sist endret: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (heretter «selskapet») overholder den sørkoreanske personopplysningsloven (Personal Information Protection Act) og annet relevant regelverk, og fastsetter og offentliggjør denne personvernerklæringen. Erklæringen gjelder for mobilappen «MathMaster» (heretter «tjenesten»).</p>
+  <h2>1. Hvilke personopplysninger som samles inn, og hvordan</h2>
+  <table>
+    <tr><th>Kategori</th><th>Opplysninger</th><th>Metode</th></tr>
+    <tr><td>Obligatorisk</td><td>Bilder og tekst av oppgaver og løsninger som brukeren legger inn</td><td>Direkte inndata (kamera/album/tekst)</td></tr>
+    <tr><td>Valgfritt</td><td>Lyd fra gjennomgang av løsningen (gjøres om til tekst på enheten; selve lydopptaket sendes ikke til serveren)</td><td>Eget opptak</td></tr>
+    <tr><td>Konto</td><td>Autentiseringsidentifikator (UID), e-postadresse, visningsnavn</td><td>Pålogging med Apple/Google</td></tr>
+    <tr><td>Automatisk</td><td>Bruksdata (forespørsels-ID, nivå, tidspunkt), kreditter/forbruk, token for appintegritet (App Check)</td><td>Genereres automatisk</td></tr>
+  </table>
+  <p class="muted">※ Barn under 14 år kan bare bruke tjenesten med samtykke fra en foresatt (verge).</p>
+  <h2>2. Formål med behandlingen</h2>
+  <ul><li>AI-basert retting, tilbakemelding og analyse av matematikkløsninger</li><li>Begrepskart og begrepsforklaringer som trengs for oppgaven</li><li>Kontoadministrasjon samt sikkerhetskopiering og gjenoppretting av læringsdata</li><li>Kjøp (kjøp i appen) og gjenoppretting av kreditter, og håndtering av gratis bruksgrense</li><li>Forebygging av misbruk og kontroll av appintegritet</li><li>Svar på henvendelser og forbedring av tjenesten</li></ul>
+  <h2>3. Databehandlere og overføring til utlandet</h2>
+  <p><b>🇨🇳 Melding om overføring til Kina:</b> AI-retting, analyse og oppgavelaging behandles på serverne til det kinesiske selskapet DeepSeek (plassert i Kina), så oppgavene og løsningene du legger inn (bilder og tekst), sendes til Kina. Kina har et annet personvernregime enn Korea, og lokale myndigheter kan kreve å få utlevert data i henhold til kinesisk lov. Pass på at navn, skole, kontaktinformasjon o.l. ikke kommer med på bildene. Tjenesten viser ikke reklame og driver ikke sporing for reklameformål.</p>
+  <p>For AI-retting og analyse og for drift av tjenesten overlater vi behandling til aktørene nedenfor, og noe av dette innebærer overføring til utlandet. Brukeren gir et eget samtykke til overføringen til utlandet første gang appen startes.</p>
+  <table>
+    <tr><th>Mottaker</th><th>Land</th><th>Opplysninger</th><th>Formål</th><th>Lagringstid</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Kina</td><td>Bilder og tekst av oppgaver og løsninger</td><td>OCR, retting og analyse, oppgavelaging, begrepskart og begrepsforklaringer, oppsummering av opptaksgjennomganger</td><td>Til formålet er oppnådd (slettes uten opphold etter behandling)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>USA</td><td>Oppgavetekst (ny oppgave og tidligere oppgaver)</td><td>Avgjøre om det er samme oppgave</td><td>Til formålet er oppnådd (slettes uten opphold etter behandling)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>USA (datalagring: Seoul-regionen)</td><td>Autentiserings- og enhetsidentifikatorer, kreditter/forbruk, sikkerhetskopidata</td><td>Autentisering, database, serverkjøring</td><td>Til kontoen slettes; logger i den perioden loven krever</td></tr>
+  </table>
+  <p>Overføringsmåte: kryptert overføring via nettverk når tjenesten brukes. Du har rett til å la være å samtykke, men uten samtykke kan du ikke bruke AI-rettingen.</p>
+  <h2>4. Lagring og sletting</h2>
+  <p>Opplysningene slettes uten opphold når formålet er oppnådd. Bilder og tekst til retting slettes uten opphold etter behandling, og driftslogger slettes etter perioden som kreves i relevant lovgivning. Når du bruker <b>«Slett konto»</b> i appen, slettes sikkerhetskopidata, konto og kreditter permanent.</p>
+  <h2>5. Rettighetene til brukeren og foresatte</h2>
+  <ul><li>Du kan be om innsyn, retting, sletting og stans i behandlingen</li><li>Du kan slette selv via <b>Innstillinger › Slett konto</b> i appen</li><li>Tilbaketrekking av samtykke: slutt å bruke tjenesten eller slett kontoen</li><li>Foresatte (verger) til barn under 14 år kan utøve disse rettighetene</li></ul>
+  <h2>6. Sikkerhetstiltak</h2>
+  <p>Kryptering under overføring (TLS), tilgangskontroll, sikkerhetsregler på serveren og verifisering av appintegritet (App Check).</p>
+  <h2>7. Personvernansvarlig og kontakt</h2>
+  <p>Personvernansvarlig: 주식회사 탑룰 · Kontakt: support@tapllul.com</p>
+  <p class="muted">Rådgivning om personvernbrudd: Personal Information Infringement Report Center (KISA) (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Endringer i erklæringen</h2>
+  <p>Erklæringen kan endres som følge av endringer i lovverket eller tjenesten. Ved endringer varsler vi i appen eller på denne siden.</p>
+</div>
+
+<!-- nl -->
+<div data-lang="nl">
+  <h1>Privacybeleid</h1>
+  <p class="muted">Dit is een vertaling. Bij verschillen gaat de Koreaanse versie voor.</p>
+  <p class="muted">Ingangsdatum: 2026-08-15 · Laatst gewijzigd: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (hierna “het bedrijf”) leeft de Zuid-Koreaanse wet op de bescherming van persoonsgegevens (Personal Information Protection Act) en andere toepasselijke wet- en regelgeving na, en stelt dit privacybeleid als volgt vast en maakt het openbaar. Dit beleid is van toepassing op de mobiele app “MathMaster” (hierna “de dienst”).</p>
+  <h2>1. Welke persoonsgegevens we verzamelen en hoe</h2>
+  <table>
+    <tr><th>Categorie</th><th>Gegevens</th><th>Methode</th></tr>
+    <tr><td>Verplicht</td><td>Afbeeldingen en tekst van opgaven en uitwerkingen die de gebruiker invoert</td><td>Directe invoer (camera/album/tekst)</td></tr>
+    <tr><td>Optioneel</td><td>Audio van de bespreking van een uitwerking (op het apparaat omgezet naar tekst; de originele audio wordt niet naar de server verzonden)</td><td>Eigen opname</td></tr>
+    <tr><td>Account</td><td>Authenticatie-ID (UID), e-mailadres, weergavenaam</td><td>Inloggen met Apple/Google</td></tr>
+    <tr><td>Automatisch</td><td>Gebruiksgegevens (verzoek-ID, niveau, tijdstip), credits/verbruik, app-integriteitstoken (App Check)</td><td>Automatisch aangemaakt</td></tr>
+  </table>
+  <p class="muted">※ Kinderen jonger dan 14 jaar mogen de dienst alleen gebruiken met toestemming van hun wettelijke vertegenwoordiger.</p>
+  <h2>2. Doeleinden van het gebruik</h2>
+  <ul><li>Nakijken, feedback en analyse van wiskunde-uitwerkingen met AI</li><li>Conceptkaarten en uitleg van begrippen die nodig zijn voor een opgave</li><li>Accountbeheer en back-up en herstel van leergegevens</li><li>Aankoop (in-app-aankoop) en herstel van credits en beheer van de gratis gebruikslimiet</li><li>Voorkomen van misbruik en controle van de app-integriteit</li><li>Beantwoorden van vragen en verbeteren van de dienst</li></ul>
+  <h2>3. Uitbesteding van verwerking en doorgifte naar het buitenland</h2>
+  <p><b>🇨🇳 Melding van doorgifte naar China:</b> AI-nakijken, analyse en het maken van opgaven worden verwerkt op servers van het Chinese bedrijf DeepSeek (gevestigd in China). De opgaven en uitwerkingen die je invoert (foto’s en tekst) worden daarom naar China verzonden. China heeft een ander stelsel voor de bescherming van persoonsgegevens dan Korea, en lokale instanties kunnen op grond van Chinees recht om gegevens vragen. Zorg ervoor dat namen, school, contactgegevens en dergelijke niet op je foto’s staan. De dienst toont geen advertenties en volgt je niet voor advertentiedoeleinden.</p>
+  <p>Voor AI-nakijken en -analyse en voor de werking van de dienst besteden we verwerking uit aan de onderstaande partijen; daarbij worden sommige gegevens naar het buitenland doorgegeven. Gebruikers geven bij de eerste keer starten van de app afzonderlijk toestemming voor de doorgifte naar het buitenland.</p>
+  <table>
+    <tr><th>Ontvanger</th><th>Land</th><th>Gegevens</th><th>Doel</th><th>Bewaartermijn</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>China</td><td>Afbeeldingen en tekst van opgaven en uitwerkingen</td><td>OCR, nakijken en analyse, opgaven maken, conceptkaarten en uitleg van begrippen, samenvatting van opgenomen besprekingen</td><td>Tot het doel is bereikt (na verwerking onverwijld vernietigd)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>VS</td><td>Opgavetekst (nieuwe en eerdere opgaven)</td><td>Bepalen of het om dezelfde opgave gaat</td><td>Tot het doel is bereikt (na verwerking onverwijld vernietigd)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>VS (gegevensopslag: regio Seoul)</td><td>Authenticatie- en apparaat-ID’s, credits/verbruik, back-upgegevens</td><td>Authenticatie, database, uitvoering op de server</td><td>Tot verwijdering van het account; logbestanden gedurende de wettelijke termijn</td></tr>
+  </table>
+  <p>Wijze van doorgifte: versleutelde verzending via het netwerk bij gebruik van de dienst. Je hebt het recht om geen toestemming te geven, maar zonder toestemming kun je AI-nakijken niet gebruiken.</p>
+  <h2>4. Bewaren en vernietigen</h2>
+  <p>Gegevens worden onverwijld vernietigd zodra het doel is bereikt. Afbeeldingen en tekst voor het nakijken worden na verwerking onverwijld vernietigd; operationele logbestanden worden vernietigd na de termijn die de toepasselijke wetgeving voorschrijft. Met <b>‘Account verwijderen’</b> in de app worden back-upgegevens, je account en je credits allemaal definitief verwijderd.</p>
+  <h2>5. Rechten van gebruikers en wettelijke vertegenwoordigers</h2>
+  <ul><li>Je kunt verzoeken om inzage, correctie, verwijdering of stopzetting van de verwerking</li><li>Je kunt zelf verwijderen via <b>Instellingen › Account verwijderen</b> in de app</li><li>Toestemming intrekken: stop met het gebruik of verwijder je account</li><li>De wettelijke vertegenwoordiger van een kind jonger dan 14 jaar kan deze rechten uitoefenen</li></ul>
+  <h2>6. Beveiligingsmaatregelen</h2>
+  <p>Versleuteling tijdens verzending (TLS), toegangscontrole, beveiligingsregels op de server en verificatie van de app-integriteit (App Check).</p>
+  <h2>7. Functionaris voor gegevensbescherming en contact</h2>
+  <p>Verantwoordelijke voor gegevensbescherming: 주식회사 탑룰 · Contact: support@tapllul.com</p>
+  <p class="muted">Advies bij inbreuk op persoonsgegevens: Personal Information Infringement Report Center van KISA (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Wijzigingen in dit beleid</h2>
+  <p>Dit beleid kan worden gewijzigd als gevolg van wijzigingen in de wetgeving of de dienst. Bij wijzigingen maken we dit bekend in de app of op deze pagina.</p>
+</div>
+
+<!-- pl -->
+<div data-lang="pl">
+  <h1>Polityka prywatności</h1>
+  <p class="muted">To jest tłumaczenie. W razie rozbieżności rozstrzygająca jest wersja koreańska.</p>
+  <p class="muted">Data wejścia w życie: 2026-08-15 · Ostatnia zmiana: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (dalej „Spółka”) przestrzega południowokoreańskiej ustawy o ochronie danych osobowych (Personal Information Protection Act) oraz innych właściwych przepisów i ustanawia oraz udostępnia niniejszą politykę prywatności. Polityka dotyczy aplikacji mobilnej „MathMaster” (dalej „Usługa”).</p>
+  <h2>1. Zakres zbieranych danych osobowych i sposób ich zbierania</h2>
+  <table>
+    <tr><th>Rodzaj</th><th>Dane</th><th>Sposób</th></tr>
+    <tr><td>Obowiązkowe</td><td>Obrazy i tekst zadań oraz rozwiązań wprowadzonych przez użytkownika</td><td>Bezpośrednie wprowadzenie (aparat/album/tekst)</td></tr>
+    <tr><td>Opcjonalne</td><td>Nagranie głosowe z omówienia rozwiązania (zamieniane na tekst na urządzeniu; oryginalne nagranie nie jest wysyłane na serwer)</td><td>Własne nagranie</td></tr>
+    <tr><td>Konto</td><td>Identyfikator uwierzytelniania (UID), adres e-mail, nazwa wyświetlana</td><td>Logowanie przez Apple/Google</td></tr>
+    <tr><td>Automatyczne</td><td>Historia korzystania (identyfikator żądania, poziom, czas), kredyty/wykorzystanie, token integralności aplikacji (App Check)</td><td>Generowane automatycznie</td></tr>
+  </table>
+  <p class="muted">※ Dzieci poniżej 14 roku życia mogą korzystać z Usługi wyłącznie za zgodą przedstawiciela ustawowego.</p>
+  <h2>2. Cele przetwarzania</h2>
+  <ul><li>Ocenianie rozwiązań matematycznych przez AI, informacja zwrotna i analiza</li><li>Mapa pojęć i wyjaśnienia pojęć potrzebnych do zadania</li><li>Zarządzanie kontem oraz tworzenie i przywracanie kopii zapasowych danych do nauki</li><li>Zakup (zakup w aplikacji) i przywracanie kredytów oraz zarządzanie limitem bezpłatnego korzystania</li><li>Zapobieganie nadużyciom i weryfikacja integralności aplikacji</li><li>Obsługa zapytań i ulepszanie Usługi</li></ul>
+  <h2>3. Powierzenie przetwarzania i przekazywanie danych za granicę</h2>
+  <p><b>🇨🇳 Informacja o przekazywaniu danych do Chin:</b> Ocenianie przez AI, analiza i tworzenie zadań odbywają się na serwerach chińskiej firmy DeepSeek (zlokalizowanych w Chinach), dlatego wprowadzone przez Ciebie zadania i rozwiązania (zdjęcia i tekst) są przesyłane do Chin. System ochrony danych osobowych w Chinach różni się od koreańskiego, a lokalne organy mogą na podstawie prawa chińskiego żądać udostępnienia danych. Dopilnuj, aby na zdjęciach nie było imienia i nazwiska, nazwy szkoły, danych kontaktowych itp. Usługa nie wyświetla reklam i nie prowadzi śledzenia w celach reklamowych.</p>
+  <p>W celu oceniania i analizy przez AI oraz prowadzenia Usługi powierzamy przetwarzanie danych poniższym podmiotom, a część danych jest przekazywana za granicę. Przy pierwszym uruchomieniu aplikacji użytkownik wyraża odrębną zgodę na przekazanie danych za granicę.</p>
+  <table>
+    <tr><th>Odbiorca</th><th>Kraj</th><th>Dane</th><th>Cel</th><th>Okres przechowywania</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Chiny</td><td>Obrazy i tekst zadań oraz rozwiązań</td><td>OCR, ocenianie i analiza, tworzenie zadań, mapa pojęć i wyjaśnienia pojęć, podsumowanie omówień nagrań</td><td>Do osiągnięcia celu (niezwłoczne usunięcie po przetworzeniu)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>USA</td><td>Tekst zadania (nowe zadanie i wcześniejsze zadania)</td><td>Ustalanie, czy to samo zadanie</td><td>Do osiągnięcia celu (niezwłoczne usunięcie po przetworzeniu)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>USA (przechowywanie danych: region Seul)</td><td>Identyfikatory uwierzytelniania i urządzenia, kredyty/wykorzystanie, dane kopii zapasowej</td><td>Uwierzytelnianie, baza danych, działanie serwera</td><td>Do usunięcia konta; logi przez okres wymagany przepisami</td></tr>
+  </table>
+  <p>Sposób przekazania: szyfrowana transmisja przez sieć podczas korzystania z Usługi. Masz prawo nie wyrazić zgody, jednak bez zgody nie możesz korzystać z oceniania przez AI.</p>
+  <h2>4. Przechowywanie i usuwanie</h2>
+  <p>Dane są niezwłocznie usuwane po osiągnięciu celu. Obrazy i tekst przesłane do oceny są niezwłocznie usuwane po przetworzeniu, a logi operacyjne są usuwane po upływie okresu wymaganego przez właściwe przepisy. Użycie w aplikacji opcji <b>„Usuń konto”</b> trwale usuwa dane kopii zapasowej, konto i kredyty.</p>
+  <h2>5. Prawa użytkowników i przedstawicieli ustawowych</h2>
+  <ul><li>Możesz żądać dostępu do danych, ich sprostowania, usunięcia lub wstrzymania przetwarzania</li><li>Możesz samodzielnie usunąć dane w aplikacji przez <b>Ustawienia › Usuń konto</b></li><li>Wycofanie zgody: zaprzestanie korzystania lub usunięcie konta</li><li>Przedstawiciel ustawowy dziecka poniżej 14 roku życia może wykonywać te prawa</li></ul>
+  <h2>6. Środki bezpieczeństwa</h2>
+  <p>Szyfrowanie transmisji (TLS), kontrola uprawnień dostępu, reguły bezpieczeństwa serwera oraz weryfikacja integralności aplikacji (App Check).</p>
+  <h2>7. Osoba odpowiedzialna za ochronę danych osobowych i kontakt</h2>
+  <p>Osoba odpowiedzialna za ochronę danych: 주식회사 탑룰 · Kontakt: support@tapllul.com</p>
+  <p class="muted">Porady w sprawie naruszenia danych osobowych: Personal Information Infringement Report Center (KISA) (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Zmiany polityki</h2>
+  <p>Polityka może zostać zmieniona w związku ze zmianą przepisów lub Usługi; o zmianach poinformujemy w aplikacji lub na tej stronie.</p>
+</div>
+
+<!-- pt-BR -->
+<div data-lang="pt-BR">
+  <h1>Política de Privacidade</h1>
+  <p class="muted">Esta é uma tradução; em caso de divergência, prevalece a versão em coreano.</p>
+  <p class="muted">Data de vigência: 2026-08-15 · Última atualização: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (doravante “Empresa”) cumpre a Lei de Proteção de Informações Pessoais da Coreia e demais leis aplicáveis, e estabelece e publica a seguinte Política de Privacidade. Esta política se aplica ao aplicativo móvel “MathMaster” (doravante “Serviço”).</p>
+  <h2>1. Dados pessoais coletados e forma de coleta</h2>
+  <table>
+    <tr><th>Categoria</th><th>Dados</th><th>Forma</th></tr>
+    <tr><td>Obrigatórios</td><td>Imagens e textos de problemas e resoluções enviados pelo usuário</td><td>Inserção direta (câmera/galeria/texto)</td></tr>
+    <tr><td>Opcionais</td><td>Áudio de revisão da resolução (convertido em texto no próprio dispositivo; o áudio original não é enviado ao servidor)</td><td>Gravação pelo usuário</td></tr>
+    <tr><td>Conta</td><td>Identificador de autenticação (UID), e-mail, nome de exibição</td><td>Login com Apple/Google</td></tr>
+    <tr><td>Automáticos</td><td>Registros de uso (identificador da solicitação, nível, horário), créditos/uso, token de integridade do app (App Check)</td><td>Gerados automaticamente</td></tr>
+  </table>
+  <p class="muted">※ Crianças menores de 14 anos só podem usar o Serviço com o consentimento do representante legal.</p>
+  <h2>2. Finalidades de uso</h2>
+  <ul><li>Correção, feedback e análise de resoluções de matemática com base em AI</li><li>Fornecimento de mapas de conceitos e explicações de conceitos necessários para o problema</li><li>Gestão de conta, backup e restauração dos dados de estudo</li><li>Compra (compra dentro do app) e restauração de créditos e gestão do limite de uso gratuito</li><li>Prevenção de uso fraudulento e verificação da integridade do app</li><li>Atendimento a dúvidas e melhoria do Serviço</li></ul>
+  <h2>3. Terceirização do tratamento e transferência internacional</h2>
+  <p><b>🇨🇳 Aviso de transferência para a China:</b> a correção, a análise e a criação de problemas por AI são processadas nos servidores (localizados na China) da empresa chinesa DeepSeek; por isso, os problemas e resoluções que você envia (fotos e texto) são transmitidos para a China. A China tem um regime de proteção de dados pessoais diferente do da Coreia, e, nos termos da legislação chinesa, autoridades locais podem exigir o fornecimento de dados. Evite que nome, escola, contato ou outros dados apareçam nas fotos. Este Serviço não exibe anúncios e não faz rastreamento para fins publicitários.</p>
+  <p>Para a correção e análise por AI e a operação do Serviço, o tratamento é confiado conforme abaixo, e parte dos dados é transferida para o exterior. Na primeira execução do app, o usuário dá consentimento separado para a transferência internacional.</p>
+  <table>
+    <tr><th>Destinatário</th><th>País</th><th>Dados</th><th>Finalidade</th><th>Prazo de retenção</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>China</td><td>Imagens e textos de problemas e resoluções</td><td>OCR, correção e análise, criação de problemas, mapa de conceitos e explicações de conceitos, resumo de revisões gravadas</td><td>Até que a finalidade seja atingida (excluídos sem demora após o processamento)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>EUA</td><td>Texto dos problemas (novo problema e problemas anteriores)</td><td>Identificação de problemas iguais</td><td>Até que a finalidade seja atingida (excluídos sem demora após o processamento)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>EUA (armazenamento de dados: região de Seul)</td><td>Identificadores de autenticação e do dispositivo, créditos/uso, dados de backup</td><td>Autenticação, banco de dados e execução do servidor</td><td>Até a exclusão da conta; registros pelo prazo exigido por lei</td></tr>
+  </table>
+  <p>Forma de transferência: transmissão criptografada pela rede de comunicação durante o uso do Serviço. Você tem o direito de não consentir, mas sem o consentimento não é possível usar a correção por AI.</p>
+  <h2>4. Retenção e exclusão</h2>
+  <p>Os dados são excluídos sem demora quando a finalidade é atingida. As imagens e textos usados na correção são excluídos sem demora após o processamento, e os registros operacionais são excluídos após o prazo previsto na legislação aplicável. Ao executar <b>‘Excluir conta’</b> no app, os dados de backup, a conta e os créditos são todos excluídos permanentemente.</p>
+  <h2>5. Direitos do usuário e do representante legal</h2>
+  <ul><li>É possível solicitar acesso, correção, exclusão e suspensão do tratamento</li><li>É possível excluir diretamente em <b>Configurações › Excluir conta</b> no app</li><li>Revogação do consentimento: parar de usar o Serviço ou excluir a conta</li><li>O representante legal de criança menor de 14 anos pode exercer esses direitos</li></ul>
+  <h2>6. Medidas de segurança</h2>
+  <p>Aplicamos criptografia na transmissão (TLS), controle de permissões de acesso, regras de segurança do servidor e verificação de integridade do app (App Check).</p>
+  <h2>7. Responsável pela proteção de dados pessoais e contato</h2>
+  <p>Responsável: 주식회사 탑룰 · Contato: support@tapllul.com</p>
+  <p class="muted">Orientação sobre violação de dados pessoais: Personal Information Infringement Report Center da KISA (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Alterações desta política</h2>
+  <p>Esta política pode ser revisada em razão de mudanças na legislação ou no Serviço; em caso de revisão, avisaremos no app ou nesta página.</p>
+</div>
+
+<!-- pt-PT -->
+<div data-lang="pt-PT">
+  <h1>Política de Privacidade</h1>
+  <p class="muted">Esta é uma tradução; em caso de divergência, prevalece a versão em coreano.</p>
+  <p class="muted">Data de entrada em vigor: 2026-08-15 · Última atualização: 2026-12-07</p>
+  <p>A 주식회사 탑룰 (Tapllul Inc.) (doravante “Empresa”) cumpre a Lei de Proteção de Informações Pessoais da Coreia e demais legislação aplicável, e estabelece e publica a seguinte Política de Privacidade. Esta política aplica-se à aplicação móvel “MathMaster” (doravante “Serviço”).</p>
+  <h2>1. Dados pessoais recolhidos e forma de recolha</h2>
+  <table>
+    <tr><th>Categoria</th><th>Dados</th><th>Forma</th></tr>
+    <tr><td>Obrigatórios</td><td>Imagens e textos de problemas e resoluções introduzidos pelo utilizador</td><td>Introdução direta (câmara/galeria/texto)</td></tr>
+    <tr><td>Opcionais</td><td>Áudio de revisão da resolução (convertido em texto no próprio dispositivo; o áudio original não é enviado para o servidor)</td><td>Gravação pelo utilizador</td></tr>
+    <tr><td>Conta</td><td>Identificador de autenticação (UID), e-mail, nome de apresentação</td><td>Início de sessão com Apple/Google</td></tr>
+    <tr><td>Automáticos</td><td>Registos de utilização (identificador do pedido, nível, hora), créditos/utilização, token de integridade da app (App Check)</td><td>Gerados automaticamente</td></tr>
+  </table>
+  <p class="muted">※ As crianças com menos de 14 anos só podem utilizar o Serviço com o consentimento do representante legal.</p>
+  <h2>2. Finalidades da utilização</h2>
+  <ul><li>Correção, feedback e análise de resoluções de matemática com base em AI</li><li>Disponibilização de mapas de conceitos e explicações de conceitos necessários para o problema</li><li>Gestão de conta, cópia de segurança e restauro dos dados de estudo</li><li>Compra (compra na app) e restauro de créditos e gestão do limite de utilização gratuita</li><li>Prevenção de utilização fraudulenta e verificação da integridade da app</li><li>Resposta a pedidos de informação e melhoria do Serviço</li></ul>
+  <h2>3. Subcontratação do tratamento e transferência internacional</h2>
+  <p><b>🇨🇳 Aviso de transferência para a China:</b> a correção, a análise e a criação de problemas por AI são processadas nos servidores (localizados na China) da empresa chinesa DeepSeek; por isso, os problemas e resoluções que introduz (fotografias e texto) são transmitidos para a China. A China tem um regime de proteção de dados pessoais diferente do da Coreia e, nos termos da legislação chinesa, as autoridades locais podem exigir o fornecimento de dados. Evite que nome, escola, contactos ou outros dados apareçam nas fotografias. Este Serviço não apresenta anúncios e não faz rastreamento para fins publicitários.</p>
+  <p>Para a correção e análise por AI e a operação do Serviço, o tratamento é subcontratado conforme abaixo, e parte dos dados é transferida para o estrangeiro. Na primeira execução da app, o utilizador dá um consentimento separado para a transferência internacional.</p>
+  <table>
+    <tr><th>Destinatário</th><th>País</th><th>Dados</th><th>Finalidade</th><th>Prazo de conservação</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>China</td><td>Imagens e textos de problemas e resoluções</td><td>OCR, correção e análise, criação de problemas, mapa de conceitos e explicações de conceitos, resumo de revisões gravadas</td><td>Até a finalidade ser atingida (eliminados sem demora após o tratamento)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>EUA</td><td>Texto dos problemas (problema novo e problemas anteriores)</td><td>Identificação de problemas iguais</td><td>Até a finalidade ser atingida (eliminados sem demora após o tratamento)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>EUA (armazenamento de dados: região de Seul)</td><td>Identificadores de autenticação e do dispositivo, créditos/utilização, dados de cópia de segurança</td><td>Autenticação, base de dados e execução do servidor</td><td>Até à eliminação da conta; registos pelo prazo legal</td></tr>
+  </table>
+  <p>Forma de transferência: transmissão cifrada através da rede de comunicações durante a utilização do Serviço. Tem o direito de não consentir, mas sem consentimento não é possível utilizar a correção por AI.</p>
+  <h2>4. Conservação e eliminação</h2>
+  <p>Os dados são eliminados sem demora quando a finalidade é atingida. As imagens e textos usados na correção são eliminados sem demora após o tratamento, e os registos operacionais são eliminados após o prazo previsto na legislação aplicável. Ao executar <b>‘Eliminar conta’</b> na app, os dados de cópia de segurança, a conta e os créditos são todos eliminados permanentemente.</p>
+  <h2>5. Direitos do utilizador e do representante legal</h2>
+  <ul><li>Pode pedir o acesso, a retificação, a eliminação e a suspensão do tratamento</li><li>Pode eliminar diretamente em <b>Definições › Eliminar conta</b> na app</li><li>Retirada do consentimento: deixar de utilizar o Serviço ou eliminar a conta</li><li>O representante legal de uma criança com menos de 14 anos pode exercer estes direitos</li></ul>
+  <h2>6. Medidas de segurança</h2>
+  <p>Aplicamos cifragem na transmissão (TLS), controlo de permissões de acesso, regras de segurança do servidor e verificação da integridade da app (App Check).</p>
+  <h2>7. Responsável pela proteção de dados pessoais e contacto</h2>
+  <p>Responsável: 주식회사 탑룰 · Contacto: support@tapllul.com</p>
+  <p class="muted">Apoio em caso de violação de dados pessoais: Personal Information Infringement Report Center da KISA (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Alterações a esta política</h2>
+  <p>Esta política pode ser revista em virtude de alterações à legislação ou ao Serviço; em caso de revisão, avisaremos na app ou nesta página.</p>
+</div>
+
+<!-- ro -->
+<div data-lang="ro">
+  <h1>Politica de confidențialitate</h1>
+  <p class="muted">Aceasta este o traducere; în caz de neconcordanță, prevalează versiunea în limba coreeană.</p>
+  <p class="muted">Data intrării în vigoare: 2026-08-15 · Ultima actualizare: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (denumită în continuare „Compania”) respectă Legea coreeană privind protecția informațiilor personale și celelalte reglementări aplicabile și stabilește și publică următoarea Politică de confidențialitate. Această politică se aplică aplicației mobile „MathMaster” (denumită în continuare „Serviciul”).</p>
+  <h2>1. Datele personale colectate și modul de colectare</h2>
+  <table>
+    <tr><th>Categorie</th><th>Date</th><th>Mod</th></tr>
+    <tr><td>Obligatorii</td><td>Imagini și texte ale problemelor și rezolvărilor introduse de utilizator</td><td>Introducere directă (cameră/galerie/text)</td></tr>
+    <tr><td>Opționale</td><td>Înregistrare vocală de analiză a rezolvării (convertită în text pe dispozitiv; înregistrarea originală nu este trimisă la server)</td><td>Înregistrare de către utilizator</td></tr>
+    <tr><td>Cont</td><td>Identificator de autentificare (UID), e-mail, nume afișat</td><td>Conectare cu Apple/Google</td></tr>
+    <tr><td>Automate</td><td>Jurnale de utilizare (identificatorul cererii, nivel, oră), credite/utilizare, token de integritate a aplicației (App Check)</td><td>Generate automat</td></tr>
+  </table>
+  <p class="muted">※ Copiii sub 14 ani pot folosi Serviciul numai cu acordul reprezentantului legal.</p>
+  <h2>2. Scopurile utilizării</h2>
+  <ul><li>Corectarea, feedbackul și analiza rezolvărilor de matematică pe bază de AI</li><li>Furnizarea hărții conceptelor și a explicațiilor conceptelor necesare pentru problemă</li><li>Gestionarea contului, copierea de rezervă și restaurarea datelor de studiu</li><li>Cumpărarea (achiziție în aplicație) și restaurarea creditelor și gestionarea limitei de utilizare gratuită</li><li>Prevenirea utilizării frauduloase și verificarea integrității aplicației</li><li>Răspunsul la solicitări și îmbunătățirea Serviciului</li></ul>
+  <h2>3. Externalizarea prelucrării și transferul internațional</h2>
+  <p><b>🇨🇳 Informare privind transferul în China:</b> corectarea, analiza și crearea de probleme cu AI sunt prelucrate pe serverele (aflate în China) ale companiei chineze DeepSeek; prin urmare, problemele și rezolvările pe care le introduci (fotografii și text) sunt transmise în China. China are un regim de protecție a datelor personale diferit de cel al Coreei, iar, conform legislației chineze, autoritățile locale pot solicita furnizarea datelor. Ai grijă ca în fotografii să nu apară numele, școala, datele de contact sau alte asemenea informații. Acest Serviciu nu afișează reclame și nu face urmărire în scop publicitar.</p>
+  <p>Pentru corectarea și analiza cu AI și pentru funcționarea Serviciului, prelucrarea este externalizată după cum urmează, iar o parte din date este transferată în străinătate. La prima pornire a aplicației, utilizatorul își dă separat acordul pentru transferul internațional.</p>
+  <table>
+    <tr><th>Destinatar</th><th>Țară</th><th>Date</th><th>Scop</th><th>Perioada de păstrare</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>China</td><td>Imagini și texte ale problemelor și rezolvărilor</td><td>OCR, corectare și analiză, crearea de probleme, harta conceptelor și explicațiile conceptelor, rezumatul analizelor înregistrate</td><td>Până la atingerea scopului (șterse fără întârziere după prelucrare)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>SUA</td><td>Textul problemelor (problema nouă și problemele anterioare)</td><td>Identificarea problemelor identice</td><td>Până la atingerea scopului (șterse fără întârziere după prelucrare)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>SUA (stocarea datelor: regiunea Seul)</td><td>Identificatori de autentificare și ai dispozitivului, credite/utilizare, date de rezervă</td><td>Autentificare, bază de date și rularea serverului</td><td>Până la ștergerea contului; jurnalele pe perioada prevăzută de lege</td></tr>
+  </table>
+  <p>Modul de transfer: transmitere criptată prin rețeaua de comunicații în timpul utilizării Serviciului. Ai dreptul să nu îți dai acordul, dar fără acord nu poți folosi corectarea cu AI.</p>
+  <h2>4. Păstrarea și ștergerea</h2>
+  <p>Datele sunt șterse fără întârziere după atingerea scopului. Imaginile și textele folosite la corectare sunt șterse fără întârziere după prelucrare, iar jurnalele de funcționare sunt șterse după expirarea perioadei prevăzute de legislația aplicabilă. Când execuți <b>„Șterge contul”</b> în aplicație, datele de rezervă, contul și creditele sunt șterse definitiv.</p>
+  <h2>5. Drepturile utilizatorului și ale reprezentantului legal</h2>
+  <ul><li>Poți solicita accesul, rectificarea, ștergerea și suspendarea prelucrării</li><li>Poți șterge direct din <b>Setări › Șterge contul</b> în aplicație</li><li>Retragerea acordului: încetarea utilizării sau ștergerea contului</li><li>Reprezentantul legal al unui copil sub 14 ani poate exercita aceste drepturi</li></ul>
+  <h2>6. Măsuri de securitate</h2>
+  <p>Aplicăm criptarea transmisiei (TLS), controlul drepturilor de acces, reguli de securitate pe server și verificarea integrității aplicației (App Check).</p>
+  <h2>7. Responsabilul cu protecția datelor personale și contact</h2>
+  <p>Responsabil: 주식회사 탑룰 · Contact: support@tapllul.com</p>
+  <p class="muted">Consiliere privind încălcarea datelor personale: Personal Information Infringement Report Center al KISA (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Modificarea politicii</h2>
+  <p>Politica poate fi revizuită în urma modificărilor legislative sau ale Serviciului; în caz de revizuire, te vom anunța în aplicație sau pe această pagină.</p>
+</div>
+
+<!-- ru -->
+<div data-lang="ru">
+  <h1>Политика конфиденциальности</h1>
+  <p class="muted">Это перевод. В случае расхождений преимущественную силу имеет версия на корейском языке.</p>
+  <p class="muted">Дата вступления в силу: 2026-08-15 · Последнее изменение: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (далее — «Компания») соблюдает Закон Республики Корея «О защите персональных данных» и другие применимые законы и устанавливает и публикует настоящую Политику конфиденциальности. Политика распространяется на мобильное приложение «MathMaster» (далее — «Сервис»).</p>
+  <h2>1. Собираемые персональные данные и способы их сбора</h2>
+  <table>
+    <tr><th>Категория</th><th>Данные</th><th>Способ</th></tr>
+    <tr><td>Обязательные</td><td>Изображения и текст задач и решений, введённые пользователем</td><td>Ввод пользователем (камера/альбом/текст)</td></tr>
+    <tr><td>Необязательные</td><td>Голос при разборе решения (преобразуется в текст на устройстве; исходная аудиозапись на сервер не передаётся)</td><td>Запись пользователем</td></tr>
+    <tr><td>Аккаунт</td><td>Идентификатор аутентификации (UID), адрес электронной почты, отображаемое имя</td><td>Вход через Apple/Google</td></tr>
+    <tr><td>Автоматически</td><td>Журналы использования (идентификатор запроса, тариф, время), кредиты/объём использования, токен целостности приложения (App Check)</td><td>Создаются автоматически</td></tr>
+  </table>
+  <p class="muted">※ Дети младше 14 лет могут пользоваться Сервисом только с согласия законного представителя.</p>
+  <h2>2. Цели использования</h2>
+  <ul><li>Проверка, отзыв и разбор решений математических задач с помощью AI</li><li>Предоставление карт понятий и объяснений понятий, необходимых для задачи</li><li>Управление аккаунтом, резервное копирование и восстановление учебных данных</li><li>Покупка кредитов (покупка в приложении), их восстановление и контроль лимита бесплатного использования</li><li>Предотвращение злоупотреблений и проверка целостности приложения</li><li>Ответы на обращения и улучшение Сервиса</li></ul>
+  <h2>3. Передача обработки и трансграничная передача данных</h2>
+  <p><b>🇨🇳 Уведомление о передаче данных в Китай:</b> проверка, разбор и создание задач с помощью AI выполняются на серверах китайской компании DeepSeek (расположенных в Китае), поэтому введённые вами задачи и решения (фото и текст) передаются в Китай. Система защиты персональных данных в Китае отличается от корейской, и в соответствии с законодательством Китая местные органы власти могут потребовать предоставить данные. Пожалуйста, следите, чтобы на фото не попадали имя, школа, контактные данные и т. п. Сервис не показывает рекламу и не ведёт отслеживание в рекламных целях.</p>
+  <p>Для проверки и разбора с помощью AI и для работы Сервиса мы поручаем обработку данных указанным ниже лицам, при этом часть данных передаётся за рубеж. При первом запуске приложения пользователь даёт отдельное согласие на трансграничную передачу.</p>
+  <table>
+    <tr><th>Получатель</th><th>Страна</th><th>Данные</th><th>Цель</th><th>Срок хранения</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Китай</td><td>Изображения и текст задач и решений</td><td>OCR, проверка и разбор, создание задач, карты понятий и объяснения понятий, краткое изложение записанного разбора</td><td>До достижения цели (уничтожаются без промедления после обработки)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>США</td><td>Текст задач (новой и предыдущих)</td><td>Определение совпадающих задач</td><td>До достижения цели (уничтожаются без промедления после обработки)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>США (хранение данных: регион Сеул)</td><td>Идентификаторы аутентификации и устройства, кредиты/объём использования, резервные копии</td><td>Аутентификация, база данных, выполнение серверного кода</td><td>До удаления аккаунта; журналы — в течение срока, установленного законом</td></tr>
+  </table>
+  <p>Способ передачи: в зашифрованном виде по сетям связи во время использования Сервиса. Вы вправе не давать согласие, однако без него проверка с помощью AI будет недоступна.</p>
+  <h2>4. Хранение и уничтожение</h2>
+  <p>Данные уничтожаются без промедления после достижения цели обработки. Изображения и текст для проверки уничтожаются без промедления после обработки, а эксплуатационные журналы — по истечении срока, установленного соответствующими законами. При выполнении в приложении функции <b>«Удалить аккаунт»</b> резервные копии, аккаунт и кредиты безвозвратно удаляются.</p>
+  <h2>5. Права пользователей и законных представителей</h2>
+  <ul><li>Право требовать доступа к данным, их исправления, удаления или приостановки обработки</li><li>Самостоятельное удаление в приложении: <b>Настройки › Удалить аккаунт</b></li><li>Отзыв согласия: прекращение использования или удаление аккаунта</li><li>Законный представитель ребёнка младше 14 лет может осуществлять эти права</li></ul>
+  <h2>6. Меры по обеспечению безопасности</h2>
+  <p>Шифрование при передаче (TLS), контроль прав доступа, правила безопасности на сервере, проверка целостности приложения (App Check).</p>
+  <h2>7. Ответственный за защиту персональных данных и контакты</h2>
+  <p>Ответственный за защиту данных: 주식회사 탑룰 · Контакты: support@tapllul.com</p>
+  <p class="muted">Консультации по нарушениям в сфере персональных данных: Центр приёма сообщений о нарушениях в сфере персональных данных (KISA) (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Изменение Политики</h2>
+  <p>Политика может изменяться в связи с изменениями законодательства или Сервиса; об изменениях сообщается в приложении или на этой странице.</p>
+</div>
+
+<!-- sk -->
+<div data-lang="sk">
+  <h1>Zásady ochrany osobných údajov</h1>
+  <p class="muted">Toto je preklad. V prípade nezrovnalostí má prednosť kórejská verzia.</p>
+  <p class="muted">Dátum účinnosti: 2026-08-15 · Posledná zmena: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (ďalej len „spoločnosť“) dodržiava kórejský zákon o ochrane osobných údajov a ďalšie súvisiace právne predpisy a týmto stanovuje a zverejňuje tieto zásady ochrany osobných údajov. Zásady sa vzťahujú na mobilnú aplikáciu „MathMaster“ (ďalej len „služba“).</p>
+  <h2>1. Zhromažďované osobné údaje a spôsob ich získavania</h2>
+  <table>
+    <tr><th>Kategória</th><th>Údaje</th><th>Spôsob</th></tr>
+    <tr><td>Povinné</td><td>Obrázky a text úloh a riešení zadané používateľom</td><td>Priame zadanie (fotoaparát/album/text)</td></tr>
+    <tr><td>Voliteľné</td><td>Hlas pri rozbore riešenia (prevod na text v zariadení; pôvodná zvuková nahrávka sa na server neodosiela)</td><td>Nahrávka používateľa</td></tr>
+    <tr><td>Účet</td><td>Identifikátor overenia (UID), e-mail, zobrazované meno</td><td>Prihlásenie cez Apple/Google</td></tr>
+    <tr><td>Automaticky</td><td>Záznamy o používaní (identifikátor požiadavky, úroveň, čas), kredity/rozsah používania, token integrity aplikácie (App Check)</td><td>Vytvárajú sa automaticky</td></tr>
+  </table>
+  <p class="muted">※ Deti mladšie ako 14 rokov môžu službu používať iba so súhlasom zákonného zástupcu.</p>
+  <h2>2. Účely použitia</h2>
+  <ul><li>Hodnotenie, spätná väzba a analýza riešení matematických úloh pomocou AI</li><li>Poskytovanie máp pojmov a vysvetlení pojmov potrebných k úlohe</li><li>Správa účtu, zálohovanie a obnova študijných údajov</li><li>Nákup kreditov (nákup v aplikácii), ich obnova a správa limitu bezplatného používania</li><li>Predchádzanie zneužívaniu a overovanie integrity aplikácie</li><li>Odpovede na otázky a zlepšovanie služby</li></ul>
+  <h2>3. Poverenie spracovaním a prenos do zahraničia</h2>
+  <p><b>🇨🇳 Upozornenie na prenos do Číny:</b> hodnotenie, analýza a vytváranie úloh pomocou AI prebiehajú na serveroch čínskej spoločnosti DeepSeek (umiestnených v Číne), preto sa vami zadané úlohy a riešenia (fotky a text) prenášajú do Číny. Systém ochrany osobných údajov v Číne sa líši od kórejského a podľa čínskych právnych predpisov môžu miestne orgány požadovať poskytnutie údajov. Dbajte, prosím, aby na fotkách neboli zachytené mená, škola, kontaktné údaje a podobne. Služba nezobrazuje reklamy a nevykonáva sledovanie na reklamné účely.</p>
+  <p>Na hodnotenie a analýzu pomocou AI a na prevádzku služby poverujeme spracovaním nižšie uvedené subjekty, pričom časť údajov sa prenáša do zahraničia. Používateľ udeľuje pri prvom spustení aplikácie samostatný súhlas s prenosom do zahraničia.</p>
+  <table>
+    <tr><th>Príjemca</th><th>Krajina</th><th>Údaje</th><th>Účel</th><th>Doba uchovávania</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Čína</td><td>Obrázky a text úloh a riešení</td><td>OCR, hodnotenie a analýza, vytváranie úloh, mapy pojmov a vysvetlenia pojmov, zhrnutie nahraného rozboru</td><td>Do splnenia účelu (po spracovaní bezodkladne zlikvidované)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>USA</td><td>Text úloh (novej a predchádzajúcich)</td><td>Rozpoznanie rovnakých úloh</td><td>Do splnenia účelu (po spracovaní bezodkladne zlikvidované)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>USA (uloženie údajov: región Soul)</td><td>Identifikátory overenia a zariadenia, kredity/rozsah používania, zálohované údaje</td><td>Overenie, databáza, beh servera</td><td>Do odstránenia účtu; záznamy počas doby stanovenej zákonom</td></tr>
+  </table>
+  <p>Spôsob prenosu: šifrovaný prenos cez komunikačné siete pri používaní služby. Máte právo súhlas neudeliť, bez neho však hodnotenie pomocou AI nebude k dispozícii.</p>
+  <h2>4. Uchovávanie a likvidácia</h2>
+  <p>Po splnení účelu údaje bezodkladne likvidujeme. Obrázky a text na hodnotenie sa po spracovaní bezodkladne zlikvidujú a prevádzkové záznamy sa zlikvidujú po uplynutí lehoty stanovenej príslušnými predpismi. Pri použití funkcie <b>„Odstrániť účet“</b> v aplikácii sa zálohované údaje, účet aj kredity natrvalo odstránia.</p>
+  <h2>5. Práva používateľov a zákonných zástupcov</h2>
+  <ul><li>Možnosť požiadať o prístup, opravu, vymazanie alebo pozastavenie spracúvania</li><li>Priame odstránenie v aplikácii cez <b>Nastavenia › Odstrániť účet</b></li><li>Odvolanie súhlasu: ukončenie používania alebo odstránenie účtu</li><li>Zákonný zástupca dieťaťa mladšieho ako 14 rokov môže uplatniť tieto práva</li></ul>
+  <h2>6. Bezpečnostné opatrenia</h2>
+  <p>Šifrovanie prenosu (TLS), kontrola prístupových práv, bezpečnostné pravidlá servera, overovanie integrity aplikácie (App Check).</p>
+  <h2>7. Zodpovedná osoba za ochranu osobných údajov a kontakt</h2>
+  <p>Zodpovedná osoba: 주식회사 탑룰 · Kontakt: support@tapllul.com</p>
+  <p class="muted">Poradenstvo pri porušení ochrany osobných údajov: Centrum pre hlásenie porušení ochrany osobných údajov (KISA) (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Zmeny zásad</h2>
+  <p>Zásady sa môžu meniť v dôsledku zmien právnych predpisov alebo služby; o zmenách informujeme v aplikácii alebo na tejto stránke.</p>
+</div>
+
+<!-- sv -->
+<div data-lang="sv">
+  <h1>Integritetspolicy</h1>
+  <p class="muted">Detta är en översättning. Vid avvikelser gäller den koreanska versionen.</p>
+  <p class="muted">Gäller från: 2026-08-15 · Senast ändrad: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (nedan ”företaget”) följer Sydkoreas lag om skydd av personuppgifter och annan tillämplig lagstiftning och fastställer och offentliggör denna integritetspolicy. Policyn gäller för mobilappen ”MathMaster” (nedan ”tjänsten”).</p>
+  <h2>1. Personuppgifter som samlas in och hur de samlas in</h2>
+  <table>
+    <tr><th>Kategori</th><th>Uppgifter</th><th>Metod</th></tr>
+    <tr><td>Obligatoriska</td><td>Bilder och text av uppgifter och lösningar som användaren anger</td><td>Direkt inmatning (kamera/album/text)</td></tr>
+    <tr><td>Valfria</td><td>Röst vid genomgång av lösningen (omvandlas till text på enheten; originalljudet skickas inte till servern)</td><td>Användarens inspelning</td></tr>
+    <tr><td>Konto</td><td>Autentiseringsidentifierare (UID), e-postadress, visningsnamn</td><td>Inloggning med Apple/Google</td></tr>
+    <tr><td>Automatiska</td><td>Användningsloggar (förfrågans ID, nivå, tidpunkt), krediter/användning, token för appintegritet (App Check)</td><td>Skapas automatiskt</td></tr>
+  </table>
+  <p class="muted">※ Barn under 14 år får använda tjänsten endast med samtycke från vårdnadshavare.</p>
+  <h2>2. Ändamål</h2>
+  <ul><li>AI-baserad rättning, feedback och analys av lösningar på matematikuppgifter</li><li>Begreppskartor och begreppsförklaringar som behövs för uppgiften</li><li>Kontohantering, säkerhetskopiering och återställning av studiedata</li><li>Köp av krediter (köp i appen), återställning av köp och hantering av gränsen för gratis användning</li><li>Förebyggande av missbruk och kontroll av appens integritet</li><li>Besvarande av förfrågningar och förbättring av tjänsten</li></ul>
+  <h2>3. Uppdrag att behandla uppgifter och överföring utomlands</h2>
+  <p><b>🇨🇳 Information om överföring till Kina:</b> AI-rättning, analys och skapande av uppgifter behandlas på servrar hos det kinesiska företaget DeepSeek (belägna i Kina), och därför skickas de uppgifter och lösningar du anger (foton och text) till Kina. Kinas system för skydd av personuppgifter skiljer sig från Koreas, och lokala myndigheter kan enligt kinesisk lag kräva att uppgifter lämnas ut. Se till att namn, skola, kontaktuppgifter och liknande inte syns på dina foton. Tjänsten visar ingen reklam och gör ingen spårning i reklamsyfte.</p>
+  <p>För AI-rättning och analys samt drift av tjänsten anlitar vi nedanstående parter för behandling, och vissa uppgifter överförs utomlands. Användaren lämnar ett separat samtycke till överföringen utomlands när appen startas första gången.</p>
+  <table>
+    <tr><th>Mottagare</th><th>Land</th><th>Uppgifter</th><th>Ändamål</th><th>Lagringstid</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Kina</td><td>Bilder och text av uppgifter och lösningar</td><td>OCR, rättning och analys, skapande av uppgifter, begreppskartor och begreppsförklaringar, sammanfattning av inspelade genomgångar</td><td>Tills ändamålet är uppnått (raderas utan dröjsmål efter behandling)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>USA</td><td>Uppgiftstext (ny uppgift och tidigare uppgifter)</td><td>Identifiering av likadana uppgifter</td><td>Tills ändamålet är uppnått (raderas utan dröjsmål efter behandling)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>USA (datalagring: regionen Seoul)</td><td>Autentiserings- och enhetsidentifierare, krediter/användning, säkerhetskopierade data</td><td>Autentisering, databas, serverkörning</td><td>Tills kontot raderas; loggar under den tid som lagen kräver</td></tr>
+  </table>
+  <p>Överföringssätt: krypterad överföring via kommunikationsnät när tjänsten används. Du har rätt att inte samtycka, men utan samtycke kan AI-rättningen inte användas.</p>
+  <h2>4. Lagring och radering</h2>
+  <p>Uppgifterna raderas utan dröjsmål när ändamålet har uppnåtts. Bilder och text för rättning raderas utan dröjsmål efter behandling, och driftloggar raderas efter den tid som gällande lagar föreskriver. Om du använder <b>”Radera konto”</b> i appen raderas säkerhetskopior, konto och krediter permanent.</p>
+  <h2>5. Användares och vårdnadshavares rättigheter</h2>
+  <ul><li>Rätt att begära tillgång, rättelse, radering eller begränsning av behandling</li><li>Radera själv i appen via <b>Inställningar › Radera konto</b></li><li>Återkalla samtycke: sluta använda tjänsten eller radera kontot</li><li>Vårdnadshavare till barn under 14 år kan utöva dessa rättigheter</li></ul>
+  <h2>6. Säkerhetsåtgärder</h2>
+  <p>Kryptering vid överföring (TLS), kontroll av åtkomstbehörighet, säkerhetsregler på servern och kontroll av appens integritet (App Check).</p>
+  <h2>7. Personuppgiftsansvarig och kontakt</h2>
+  <p>Ansvarig för skydd av personuppgifter: 주식회사 탑룰 · Kontakt: support@tapllul.com</p>
+  <p class="muted">Rådgivning vid intrång i personuppgifter: Centret för anmälan av intrång i personuppgifter (KISA) (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Ändringar av policyn</h2>
+  <p>Policyn kan ändras till följd av ändrad lagstiftning eller ändringar i tjänsten; ändringar meddelas i appen eller på denna sida.</p>
+</div>
+
+<!-- th -->
+<div data-lang="th">
+  <h1>นโยบายความเป็นส่วนตัว</h1>
+  <p class="muted">เอกสารนี้เป็นฉบับแปล หากมีข้อความไม่ตรงกัน ให้ถือฉบับภาษาเกาหลีเป็นหลัก</p>
+  <p class="muted">วันที่มีผลบังคับใช้: 2026-08-15 · แก้ไขล่าสุด: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (ต่อไปนี้เรียกว่า “บริษัท”) ปฏิบัติตามกฎหมายคุ้มครองข้อมูลส่วนบุคคล (Personal Information Protection Act) ของเกาหลีและกฎหมายอื่นที่เกี่ยวข้อง และได้จัดทำและเปิดเผยนโยบายความเป็นส่วนตัวดังต่อไปนี้ นโยบายนี้ใช้กับแอปพลิเคชันมือถือ “MathMaster” (ต่อไปนี้เรียกว่า “บริการ”)</p>
+  <h2>1. รายการข้อมูลส่วนบุคคลที่เก็บรวบรวมและวิธีการเก็บ</h2>
+  <table>
+    <tr><th>ประเภท</th><th>รายการ</th><th>วิธีการ</th></tr>
+    <tr><td>จำเป็น</td><td>รูปภาพและข้อความของโจทย์·วิธีทำที่ผู้ใช้ป้อน</td><td>ผู้ใช้ป้อนเอง (ถ่ายรูป/อัลบั้ม/ข้อความ)</td></tr>
+    <tr><td>ไม่บังคับ</td><td>เสียงรีวิววิธีทำ (แปลงเป็นข้อความภายในอุปกรณ์ ไม่ส่งไฟล์เสียงต้นฉบับไปยังเซิร์ฟเวอร์)</td><td>ผู้ใช้อัดเสียงเอง</td></tr>
+    <tr><td>บัญชี</td><td>ตัวระบุการยืนยันตัวตน (UID), อีเมล, ชื่อที่แสดง</td><td>เข้าสู่ระบบด้วย Apple/Google</td></tr>
+    <tr><td>อัตโนมัติ</td><td>บันทึกการใช้งาน (ตัวระบุคำขอ·ระดับ·เวลา), เครดิต/ปริมาณการใช้งาน, โทเค็นความสมบูรณ์ของแอป (App Check)</td><td>สร้างขึ้นโดยอัตโนมัติ</td></tr>
+  </table>
+  <p class="muted">※ เด็กอายุต่ำกว่า 14 ปีสามารถใช้บริการได้เฉพาะเมื่อได้รับความยินยอมจากผู้แทนโดยชอบธรรมเท่านั้น</p>
+  <h2>2. วัตถุประสงค์ในการใช้</h2>
+  <ul><li>การตรวจ·ให้ความคิดเห็น·วิเคราะห์วิธีทำคณิตศาสตร์ด้วย AI</li><li>การให้แผนผังแนวคิด·คำอธิบายแนวคิดที่จำเป็นสำหรับโจทย์</li><li>การจัดการบัญชี การสำรองและกู้คืนข้อมูลการเรียน</li><li>การซื้อเครดิต (การชำระเงินภายในแอป)·การกู้คืน และการจัดการขีดจำกัดการใช้งานฟรี</li><li>การป้องกันการใช้งานโดยมิชอบและการตรวจสอบความสมบูรณ์ของแอป</li><li>การตอบข้อสอบถามและการปรับปรุงบริการ</li></ul>
+  <h2>3. การมอบหมายให้ประมวลผลและการโอนไปต่างประเทศ</h2>
+  <p><b>🇨🇳 ประกาศการโอนข้อมูลไปยังประเทศจีน:</b> การตรวจ·การวิเคราะห์·การสร้างโจทย์ด้วย AI ประมวลผลบนเซิร์ฟเวอร์ของ DeepSeek ซึ่งเป็นบริษัทจีน (ตั้งอยู่ในประเทศจีน) ดังนั้นโจทย์·วิธีทำ (รูปภาพ·ข้อความ) ที่คุณป้อนจะถูกส่งไปยังประเทศจีน ระบบคุ้มครองข้อมูลส่วนบุคคลของจีนแตกต่างจากของเกาหลี และหน่วยงานท้องถิ่นอาจขอให้ส่งมอบข้อมูลตามกฎหมายจีน โปรดระวังไม่ให้ชื่อ·โรงเรียน·ข้อมูลติดต่อ ฯลฯ ปรากฏในรูปภาพ บริการนี้ไม่แสดงโฆษณาและไม่มีการติดตามเพื่อวัตถุประสงค์ด้านโฆษณา</p>
+  <p>เพื่อการตรวจ·วิเคราะห์ด้วย AI และการดำเนินบริการ บริษัทได้มอบหมายการประมวลผลดังต่อไปนี้ โดยบางส่วนมีการโอนไปต่างประเทศ ผู้ใช้จะให้ความยินยอมต่อการโอนไปต่างประเทศแยกต่างหากเมื่อเปิดแอปครั้งแรก</p>
+  <table>
+    <tr><th>ผู้รับโอน</th><th>ประเทศ</th><th>รายการ</th><th>วัตถุประสงค์</th><th>ระยะเวลาการเก็บรักษา</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>จีน</td><td>รูปภาพและข้อความของโจทย์·วิธีทำ</td><td>OCR·การตรวจ·การวิเคราะห์, การสร้างโจทย์, แผนผังแนวคิด·คำอธิบายแนวคิด, การสรุปรีวิวจากการอัดเสียง</td><td>จนกว่าจะบรรลุวัตถุประสงค์ (ทำลายโดยไม่ชักช้าหลังการประมวลผล)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>สหรัฐอเมริกา</td><td>ข้อความโจทย์ (โจทย์ใหม่และโจทย์ก่อนหน้า)</td><td>การตัดสินว่าเป็นโจทย์เดียวกันหรือไม่</td><td>จนกว่าจะบรรลุวัตถุประสงค์ (ทำลายโดยไม่ชักช้าหลังการประมวลผล)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>สหรัฐอเมริกา (จัดเก็บข้อมูล: ภูมิภาคโซล)</td><td>ตัวระบุการยืนยันตัวตน·อุปกรณ์, เครดิต/ปริมาณการใช้งาน, ข้อมูลสำรอง</td><td>การยืนยันตัวตน·ฐานข้อมูล·การทำงานของเซิร์ฟเวอร์</td><td>จนกว่าจะลบบัญชี ส่วนบันทึก (log) เก็บตามระยะเวลาที่กฎหมายกำหนด</td></tr>
+  </table>
+  <p>วิธีการโอน: ส่งผ่านเครือข่ายสารสนเทศและการสื่อสารแบบเข้ารหัสในขณะใช้บริการ คุณมีสิทธิ์ไม่ให้ความยินยอม แต่หากไม่ยินยอมจะไม่สามารถใช้การตรวจด้วย AI ได้</p>
+  <h2>4. การเก็บรักษาและการทำลาย</h2>
+  <p>เมื่อบรรลุวัตถุประสงค์แล้ว ข้อมูลจะถูกทำลายโดยไม่ชักช้า รูปภาพ·ข้อความสำหรับการตรวจจะถูกทำลายโดยไม่ชักช้าหลังการประมวลผล และบันทึกการดำเนินงานจะถูกทำลายหลังพ้นระยะเวลาที่กฎหมายที่เกี่ยวข้องกำหนด เมื่อใช้ <b>“ลบบัญชี”</b> ในแอป ข้อมูลสำรอง บัญชี และเครดิตทั้งหมดจะถูกลบอย่างถาวร</p>
+  <h2>5. สิทธิของผู้ใช้และผู้แทนโดยชอบธรรม</h2>
+  <ul><li>สามารถขอเข้าถึง·แก้ไข·ลบ·ระงับการประมวลผลได้</li><li>สามารถลบได้เองผ่าน <b>การตั้งค่า › ลบบัญชี</b> ในแอป</li><li>การถอนความยินยอม: หยุดใช้บริการหรือลบบัญชี</li><li>ผู้แทนโดยชอบธรรมของเด็กอายุต่ำกว่า 14 ปีสามารถใช้สิทธิเหล่านี้ได้</li></ul>
+  <h2>6. มาตรการรักษาความปลอดภัย</h2>
+  <p>ใช้การเข้ารหัสระหว่างการส่งข้อมูล (TLS), การควบคุมสิทธิ์การเข้าถึง, กฎความปลอดภัยของเซิร์ฟเวอร์ และการตรวจสอบความสมบูรณ์ของแอป (App Check)</p>
+  <h2>7. ผู้รับผิดชอบด้านการคุ้มครองข้อมูลส่วนบุคคลและช่องทางติดต่อ</h2>
+  <p>ผู้รับผิดชอบด้านการคุ้มครองข้อมูล: 주식회사 탑룰 · ติดต่อ: support@tapllul.com</p>
+  <p class="muted">การปรึกษาเรื่องการละเมิดข้อมูลส่วนบุคคล: ศูนย์รับแจ้งการละเมิดข้อมูลส่วนบุคคล (KISA) (privacy.kisa.or.kr / 118)</p>
+  <h2>8. การเปลี่ยนแปลงนโยบาย</h2>
+  <p>นโยบายนี้อาจมีการแก้ไขตามการเปลี่ยนแปลงของกฎหมายหรือบริการ และเมื่อมีการแก้ไข จะแจ้งให้ทราบผ่านแอปหรือหน้านี้</p>
+</div>
+
+<!-- tr -->
+<div data-lang="tr">
+  <h1>Gizlilik Politikası</h1>
+  <p class="muted">Bu bir çeviridir; herhangi bir farklılık durumunda Korece sürüm esas alınır.</p>
+  <p class="muted">Yürürlük tarihi: 2026-08-15 · Son güncelleme: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (bundan sonra “Şirket”), Kore Kişisel Bilgilerin Korunması Kanunu (Personal Information Protection Act) ve ilgili diğer mevzuata uyar ve aşağıdaki Gizlilik Politikasını belirleyip kamuya açıklar. Bu politika “MathMaster” mobil uygulaması (bundan sonra “Hizmet”) için geçerlidir.</p>
+  <h2>1. Toplanan kişisel veriler ve toplama yöntemi</h2>
+  <table>
+    <tr><th>Tür</th><th>Veriler</th><th>Yöntem</th></tr>
+    <tr><td>Zorunlu</td><td>Kullanıcının girdiği soru ve çözüm görselleri ile metinleri</td><td>Doğrudan giriş (kamera/albüm/metin)</td></tr>
+    <tr><td>İsteğe bağlı</td><td>Çözüm incelemesi ses kaydı (cihaz üzerinde metne dönüştürülür; orijinal ses kaydı sunucuya gönderilmez)</td><td>Kullanıcının kendi kaydı</td></tr>
+    <tr><td>Hesap</td><td>Kimlik doğrulama tanımlayıcısı (UID), e-posta, görünen ad</td><td>Apple/Google ile giriş</td></tr>
+    <tr><td>Otomatik</td><td>Kullanım kayıtları (istek tanımlayıcısı, kademe, zaman), kredi/kullanım miktarı, uygulama bütünlüğü belirteci (App Check)</td><td>Otomatik olarak oluşturulur</td></tr>
+  </table>
+  <p class="muted">※ 14 yaşından küçük çocuklar Hizmeti yalnızca yasal temsilcilerinin onayı ile kullanabilir.</p>
+  <h2>2. Kullanım amaçları</h2>
+  <ul><li>Matematik çözümlerinin AI ile puanlanması, geri bildirim ve analizi</li><li>Sorular için gereken kavram haritası ve kavram açıklamalarının sunulması</li><li>Hesap yönetimi, öğrenme verilerinin yedeklenmesi ve geri yüklenmesi</li><li>Kredi satın alma (uygulama içi ödeme), geri yükleme ve ücretsiz kullanım sınırının yönetimi</li><li>Kötüye kullanımın önlenmesi ve uygulama bütünlüğünün doğrulanması</li><li>Taleplere yanıt verilmesi ve Hizmetin iyileştirilmesi</li></ul>
+  <h2>3. İşlemenin devredilmesi ve yurt dışına aktarım</h2>
+  <p><b>🇨🇳 Çin'e aktarım bildirimi:</b> AI ile puanlama, analiz ve soru oluşturma, Çinli bir şirket olan DeepSeek'in sunucularında (Çin'de bulunan) işlendiğinden, girdiğiniz sorular ve çözümler (fotoğraf ve metin) Çin'e gönderilir. Çin'in kişisel verilerin korunması sistemi Kore'ninkinden farklıdır ve Çin mevzuatı uyarınca yerel makamlar verilerin sağlanmasını talep edebilir. Lütfen fotoğraflarda ad, okul, iletişim bilgisi vb. görünmemesine dikkat edin. Bu Hizmet reklam göstermez ve reklam amaçlı izleme yapmaz.</p>
+  <p>AI ile puanlama ve analiz ile Hizmetin işletilmesi için işleme aşağıdaki taraflara devredilmekte olup bir kısmı yurt dışına aktarılmaktadır. Kullanıcılar, uygulamanın ilk açılışında yurt dışına aktarıma ayrıca onay verir.</p>
+  <table>
+    <tr><th>Alıcı</th><th>Ülke</th><th>Veriler</th><th>Amaç</th><th>Saklama süresi</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Çin</td><td>Soru ve çözüm görselleri ile metinleri</td><td>OCR, puanlama ve analiz; soru oluşturma; kavram haritası ve kavram açıklamaları; ses kaydı incelemesi özeti</td><td>Amaç gerçekleşene kadar (işlemden sonra gecikmeksizin imha edilir)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>ABD</td><td>Soru metni (yeni soru ve önceki sorular)</td><td>Aynı soru olup olmadığının belirlenmesi</td><td>Amaç gerçekleşene kadar (işlemden sonra gecikmeksizin imha edilir)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>ABD (veri depolama: Seul bölgesi)</td><td>Kimlik doğrulama ve cihaz tanımlayıcıları, kredi/kullanım miktarı, yedek veriler</td><td>Kimlik doğrulama, veritabanı, sunucu çalıştırma</td><td>Hesap silinene kadar; kayıtlar mevzuatta öngörülen süre boyunca</td></tr>
+  </table>
+  <p>Aktarım yöntemi: Hizmet kullanılırken bilgi ve iletişim ağı üzerinden şifreli olarak iletilir. Onay vermeme hakkınız vardır; ancak onay vermezseniz AI ile puanlamayı kullanamazsınız.</p>
+  <h2>4. Saklama ve imha</h2>
+  <p>Amaç gerçekleştiğinde veriler gecikmeksizin imha edilir. Puanlama için kullanılan görseller ve metinler işlemden sonra gecikmeksizin imha edilir; işletim kayıtları ilgili mevzuatta öngörülen süre sonunda imha edilir. Uygulama içinde <b>‘Hesabı Sil’</b> işlemi yapıldığında yedek veriler, hesap ve krediler kalıcı olarak silinir.</p>
+  <h2>5. Kullanıcıların ve yasal temsilcilerin hakları</h2>
+  <ul><li>Erişim, düzeltme, silme ve işlemenin durdurulmasını talep edebilirsiniz</li><li>Uygulama içinde <b>Ayarlar › Hesabı Sil</b> ile doğrudan silebilirsiniz</li><li>Onayın geri alınması: kullanımı bırakarak veya hesabı silerek</li><li>14 yaşından küçük çocukların yasal temsilcileri bu hakları kullanabilir</li></ul>
+  <h2>6. Güvenlik önlemleri</h2>
+  <p>İletim sırasında şifreleme (TLS), erişim yetkisi kontrolü, sunucu güvenlik kuralları ve uygulama bütünlüğü doğrulaması (App Check) uygulanır.</p>
+  <h2>7. Kişisel verilerin korunmasından sorumlu kişi ve iletişim</h2>
+  <p>Veri koruma sorumlusu: 주식회사 탑룰 · İletişim: support@tapllul.com</p>
+  <p class="muted">Kişisel veri ihlali danışmanlığı: Kişisel Veri İhlali Bildirim Merkezi (KISA) (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Politikadaki değişiklikler</h2>
+  <p>Bu politika mevzuat veya Hizmet değişikliklerine bağlı olarak güncellenebilir; güncellemeler uygulamada veya bu sayfada duyurulur.</p>
+</div>
+
+<!-- uk -->
+<div data-lang="uk">
+  <h1>Політика конфіденційності</h1>
+  <p class="muted">Це переклад; у разі розбіжностей переважну силу має корейська версія.</p>
+  <p class="muted">Дата набрання чинності: 2026-08-15 · Останні зміни: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (далі — «Компанія») дотримується корейського Закону про захист персональної інформації (Personal Information Protection Act) та інших відповідних законів і встановлює й оприлюднює цю Політику конфіденційності. Ця політика поширюється на мобільний застосунок «MathMaster» (далі — «Сервіс»).</p>
+  <h2>1. Персональні дані, які збираються, і способи їх збору</h2>
+  <table>
+    <tr><th>Категорія</th><th>Дані</th><th>Спосіб</th></tr>
+    <tr><td>Обов'язкові</td><td>Зображення й текст задач і розв'язків, введені користувачем</td><td>Безпосереднє введення (камера/альбом/текст)</td></tr>
+    <tr><td>Необов'язкові</td><td>Голосовий запис розбору розв'язку (перетворюється на текст на пристрої; оригінальний запис на сервер не надсилається)</td><td>Власний запис користувача</td></tr>
+    <tr><td>Обліковий запис</td><td>Ідентифікатор автентифікації (UID), електронна пошта, відображуване ім'я</td><td>Вхід через Apple/Google</td></tr>
+    <tr><td>Автоматично</td><td>Журнали використання (ідентифікатор запиту, рівень, час), кредити/обсяг використання, токен цілісності застосунку (App Check)</td><td>Створюються автоматично</td></tr>
+  </table>
+  <p class="muted">※ Діти віком до 14 років можуть користуватися Сервісом лише за згодою законного представника.</p>
+  <h2>2. Мета використання</h2>
+  <ul><li>Перевірка, відгук і аналіз математичних розв'язків за допомогою AI</li><li>Надання карти понять і пояснень понять, потрібних для задачі</li><li>Керування обліковим записом, резервне копіювання й відновлення навчальних даних</li><li>Купівля кредитів (покупка в застосунку), їх відновлення та керування лімітом безкоштовного використання</li><li>Запобігання зловживанням і перевірка цілісності застосунку</li><li>Відповіді на звернення та вдосконалення Сервісу</li></ul>
+  <h2>3. Доручення обробки та передача за кордон</h2>
+  <p><b>🇨🇳 Повідомлення про передачу до Китаю:</b> AI-перевірка, аналіз і створення задач обробляються на серверах китайської компанії DeepSeek (розташованих у Китаї), тому введені вами задачі й розв'язки (фото й текст) передаються до Китаю. Система захисту персональних даних у Китаї відрізняється від корейської, і відповідно до законодавства Китаю місцеві органи можуть вимагати надання даних. Будь ласка, стежте, щоб на фото не потрапляли ім'я, школа, контактні дані тощо. Сервіс не показує реклами й не здійснює відстеження з рекламною метою.</p>
+  <p>Для AI-перевірки й аналізу та роботи Сервісу обробку доручено наведеним нижче особам, і частина даних передається за кордон. Під час першого запуску застосунку користувач окремо надає згоду на передачу за кордон.</p>
+  <table>
+    <tr><th>Отримувач</th><th>Країна</th><th>Дані</th><th>Мета</th><th>Строк зберігання</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Китай</td><td>Зображення й текст задач і розв'язків</td><td>OCR, перевірка й аналіз; створення задач; карта понять і пояснення понять; підсумок розбору за записом</td><td>До досягнення мети (знищуються без зволікань після обробки)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>США</td><td>Текст задач (нова задача й попередні задачі)</td><td>Визначення однакових задач</td><td>До досягнення мети (знищуються без зволікань після обробки)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>США (зберігання даних: регіон Сеул)</td><td>Ідентифікатори автентифікації та пристрою, кредити/обсяг використання, резервні дані</td><td>Автентифікація, база даних, виконання серверного коду</td><td>До видалення облікового запису; журнали — протягом строку, встановленого законом</td></tr>
+  </table>
+  <p>Спосіб передачі: під час користування Сервісом дані передаються в зашифрованому вигляді через інформаційно-комунікаційні мережі. Ви маєте право не надавати згоду, але без згоди AI-перевірка буде недоступна.</p>
+  <h2>4. Зберігання та знищення</h2>
+  <p>Після досягнення мети дані знищуються без зволікань. Зображення й текст для перевірки знищуються без зволікань після обробки, а службові журнали — після закінчення строку, встановленого відповідним законодавством. Під час виконання дії <b>«Видалити обліковий запис»</b> у застосунку резервні дані, обліковий запис і кредити остаточно видаляються.</p>
+  <h2>5. Права користувачів і законних представників</h2>
+  <ul><li>Можна вимагати доступу, виправлення, видалення або зупинення обробки</li><li>Можна видалити самостійно через <b>Налаштування › Видалити обліковий запис</b> у застосунку</li><li>Відкликання згоди: припинення використання або видалення облікового запису</li><li>Законні представники дітей віком до 14 років можуть здійснювати ці права</li></ul>
+  <h2>6. Заходи безпеки</h2>
+  <p>Застосовуються шифрування під час передачі (TLS), контроль прав доступу, правила безпеки сервера та перевірка цілісності застосунку (App Check).</p>
+  <h2>7. Відповідальна особа за захист персональних даних і контакти</h2>
+  <p>Відповідальна особа: 주식회사 탑룰 · Контакт: support@tapllul.com</p>
+  <p class="muted">Консультації щодо порушень у сфері персональних даних: Центр повідомлень про порушення персональних даних (KISA) (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Зміни політики</h2>
+  <p>Політика може змінюватися відповідно до змін законодавства чи Сервісу; про зміни буде повідомлено в застосунку або на цій сторінці.</p>
+</div>
+
+<!-- vi -->
+<div data-lang="vi">
+  <h1>Chính sách quyền riêng tư</h1>
+  <p class="muted">Đây là bản dịch; trong trường hợp có sự khác biệt, bản tiếng Hàn sẽ được ưu tiên áp dụng.</p>
+  <p class="muted">Ngày hiệu lực: 2026-08-15 · Sửa đổi lần cuối: 2026-12-07</p>
+  <p>주식회사 탑룰 (Tapllul Inc.) (sau đây gọi là “Công ty”) tuân thủ Luật Bảo vệ Thông tin Cá nhân của Hàn Quốc (Personal Information Protection Act) và các luật liên quan khác, đồng thời thiết lập và công bố Chính sách quyền riêng tư như sau. Chính sách này áp dụng cho ứng dụng di động “MathMaster” (sau đây gọi là “Dịch vụ”).</p>
+  <h2>1. Các mục thông tin cá nhân được thu thập và phương thức thu thập</h2>
+  <table>
+    <tr><th>Phân loại</th><th>Mục thông tin</th><th>Phương thức</th></tr>
+    <tr><td>Bắt buộc</td><td>Hình ảnh và văn bản về bài toán và lời giải do người dùng nhập</td><td>Nhập trực tiếp (chụp ảnh/thư viện ảnh/văn bản)</td></tr>
+    <tr><td>Tùy chọn</td><td>Giọng nói khi xem lại lời giải (chuyển thành văn bản trên thiết bị; bản ghi âm gốc không được gửi đến máy chủ)</td><td>Tự ghi âm</td></tr>
+    <tr><td>Tài khoản</td><td>Mã định danh xác thực (UID), email, tên hiển thị</td><td>Đăng nhập bằng Apple/Google</td></tr>
+    <tr><td>Tự động</td><td>Nhật ký sử dụng (mã định danh yêu cầu, cấp độ (tier), thời điểm), tín dụng/mức sử dụng, mã thông báo toàn vẹn ứng dụng (App Check)</td><td>Tạo tự động</td></tr>
+  </table>
+  <p class="muted">※ Trẻ em dưới 14 tuổi chỉ được sử dụng Dịch vụ khi có sự đồng ý của người đại diện theo pháp luật.</p>
+  <h2>2. Mục đích sử dụng</h2>
+  <ul><li>Chấm điểm, phản hồi và phân tích lời giải toán dựa trên AI</li><li>Cung cấp bản đồ khái niệm và giải thích các khái niệm cần thiết cho bài toán</li><li>Quản lý tài khoản, sao lưu và khôi phục dữ liệu học tập</li><li>Mua (thanh toán trong ứng dụng) và khôi phục tín dụng, quản lý hạn mức sử dụng miễn phí</li><li>Ngăn chặn sử dụng gian lận và xác minh tính toàn vẹn của ứng dụng</li><li>Giải đáp yêu cầu hỗ trợ và cải thiện Dịch vụ</li></ul>
+  <h2>3. Ủy thác xử lý và chuyển giao ra nước ngoài</h2>
+  <p><b>🇨🇳 Thông báo về việc chuyển giao sang Trung Quốc:</b> Việc chấm điểm, phân tích và tạo bài toán bằng AI được xử lý trên máy chủ (đặt tại Trung Quốc) của DeepSeek, một công ty Trung Quốc; do đó, các bài toán và lời giải (ảnh và văn bản) mà bạn nhập sẽ được chuyển sang Trung Quốc. Chế độ bảo vệ thông tin cá nhân của Trung Quốc khác với Hàn Quốc, và theo luật pháp Trung Quốc, các cơ quan sở tại có thể yêu cầu cung cấp dữ liệu. Vui lòng đảm bảo rằng tên, trường học, thông tin liên lạc, v.v. không xuất hiện trong ảnh của bạn. Dịch vụ này không hiển thị quảng cáo và không theo dõi người dùng vì mục đích quảng cáo.</p>
+  <p>Để chấm điểm, phân tích bằng AI và vận hành Dịch vụ, chúng tôi ủy thác xử lý như dưới đây, trong đó một phần dữ liệu được chuyển ra nước ngoài. Người dùng đồng ý riêng với việc chuyển giao ra nước ngoài khi khởi chạy ứng dụng lần đầu.</p>
+  <table>
+    <tr><th>Bên nhận chuyển giao</th><th>Quốc gia</th><th>Mục thông tin</th><th>Mục đích</th><th>Thời hạn lưu giữ</th></tr>
+    <tr><td>Hangzhou DeepSeek Artificial Intelligence Co., Ltd. (DeepSeek)</td><td>Trung Quốc</td><td>Hình ảnh và văn bản về bài toán và lời giải</td><td>OCR, chấm điểm, phân tích, tạo bài toán, bản đồ khái niệm và giải thích khái niệm, tóm tắt bản ghi âm xem lại</td><td>Cho đến khi đạt được mục đích (hủy ngay sau khi xử lý)</td></tr>
+    <tr><td>TypeSafe AI, Inc. (Jev)</td><td>Hoa Kỳ</td><td>Văn bản bài toán (bài toán mới và bài toán trước đó)</td><td>Xác định bài toán trùng lặp</td><td>Cho đến khi đạt được mục đích (hủy ngay sau khi xử lý)</td></tr>
+    <tr><td>Google LLC (Firebase)</td><td>Hoa Kỳ (lưu trữ dữ liệu: khu vực Seoul)</td><td>Mã định danh xác thực và thiết bị, tín dụng/mức sử dụng, dữ liệu sao lưu</td><td>Xác thực, cơ sở dữ liệu, vận hành máy chủ</td><td>Cho đến khi xóa tài khoản; nhật ký được lưu theo thời hạn luật định</td></tr>
+  </table>
+  <p>Phương thức chuyển giao: truyền mã hóa qua mạng thông tin và truyền thông khi sử dụng Dịch vụ. Bạn có quyền không đồng ý, tuy nhiên nếu không đồng ý, bạn sẽ không thể sử dụng tính năng chấm điểm bằng AI.</p>
+  <h2>4. Lưu giữ và hủy</h2>
+  <p>Thông tin được hủy ngay khi đạt được mục đích. Hình ảnh và văn bản dùng để chấm điểm được hủy ngay sau khi xử lý; nhật ký vận hành được hủy sau thời hạn theo quy định của pháp luật liên quan. Khi bạn thực hiện <b>‘Xóa tài khoản’</b> trong ứng dụng, toàn bộ dữ liệu sao lưu, tài khoản và tín dụng sẽ bị xóa vĩnh viễn.</p>
+  <h2>5. Quyền của người dùng và người đại diện theo pháp luật</h2>
+  <ul><li>Có thể yêu cầu truy cập, chỉnh sửa, xóa hoặc tạm ngừng xử lý thông tin</li><li>Có thể tự xóa qua <b>Cài đặt › Xóa tài khoản</b> trong ứng dụng</li><li>Rút lại sự đồng ý: ngừng sử dụng hoặc xóa tài khoản</li><li>Người đại diện theo pháp luật của trẻ em dưới 14 tuổi có thể thực hiện các quyền này</li></ul>
+  <h2>6. Biện pháp bảo đảm an toàn</h2>
+  <p>Áp dụng mã hóa khi truyền (TLS), kiểm soát quyền truy cập, quy tắc bảo mật máy chủ và xác minh tính toàn vẹn của ứng dụng (App Check).</p>
+  <h2>7. Người chịu trách nhiệm bảo vệ thông tin cá nhân và thông tin liên hệ</h2>
+  <p>Người chịu trách nhiệm bảo vệ: 주식회사 탑룰 · Liên hệ: support@tapllul.com</p>
+  <p class="muted">Tư vấn về vi phạm thông tin cá nhân: Trung tâm Báo cáo Vi phạm Thông tin Cá nhân (KISA) (privacy.kisa.or.kr / 118)</p>
+  <h2>8. Thay đổi chính sách</h2>
+  <p>Chính sách này có thể được sửa đổi do thay đổi về luật pháp hoặc Dịch vụ; khi sửa đổi, chúng tôi sẽ thông báo trong ứng dụng hoặc trên trang này.</p>
+</div>
+
 <script>
-  const btns = document.querySelectorAll('.lang-btn');
-  btns.forEach(b => b.addEventListener('click', () => {
-    btns.forEach(x => x.classList.toggle('active', x === b));
-    document.querySelectorAll('[data-lang]').forEach(el =>
-      el.classList.toggle('show', el.getAttribute('data-lang') === b.dataset.set));
-    document.documentElement.lang = b.dataset.set === 'zh' ? 'zh-Hans' : b.dataset.set;
-  }));
+  const sel = document.getElementById('lang');
+  const codes = [...sel.options].map(o => o.value);
+  function show(code) {
+    document.querySelectorAll('[data-lang]').forEach(el => el.classList.toggle('show', el.getAttribute('data-lang') === code));
+    sel.value = code;
+    document.documentElement.lang = code === 'zh' ? 'zh-Hans' : code;
+    document.documentElement.dir = (code === 'ar' || code === 'he') ? 'rtl' : 'ltr';
+  }
+  // 브라우저 언어로 자동 선택 (없으면 한국어)
+  function pick() {
+    const q = new URLSearchParams(location.search).get('lang');
+    if (q && codes.includes(q)) return q;
+    for (const l of navigator.languages || [navigator.language]) {
+      const t = l.toLowerCase();
+      if (t.startsWith('zh')) return (t.includes('hant') || t.includes('tw') || t.includes('hk')) ? 'zh-Hant' : 'zh';
+      if (t.startsWith('pt')) return t.includes('br') ? 'pt-BR' : 'pt-PT';
+      if (t.startsWith('no') || t.startsWith('nn') || t.startsWith('nb')) return 'nb';
+      if (t.startsWith('iw')) return 'he';
+      const base = t.split('-')[0];
+      if (codes.includes(base)) return base;
+    }
+    return 'ko';
+  }
+  sel.addEventListener('change', () => show(sel.value));
+  show(pick());
 </script>
 </body>
 </html>
