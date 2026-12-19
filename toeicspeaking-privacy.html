@@ -51,11 +51,14 @@
   <h2>1. 수집하는 개인정보 항목</h2>
   <table>
     <tr><th>구분</th><th>항목</th><th>방법</th></tr>
-    <tr><td>계정</td><td>인증 식별자(UID), 이메일, 표시 이름</td><td>Google 로그인(Firebase Authentication)</td></tr>
+    <tr><td>계정</td><td>인증 식별자(UID), 이메일(Apple의 “이메일 가리기”를 쓰면 가려진 주소), 표시 이름</td><td>Apple 로그인 또는 Google 로그인(Firebase Authentication)</td></tr>
     <tr><td>답안·문제</td><td>이용자가 말한 답을 글자로 바꾼 텍스트, 문제 내용</td><td>AI 채점·문제 생성 요청 시 자동 전송</td></tr>
     <tr><td>이용·결제 기록</td><td>크레딧 잔액, 하루 호출 횟수, 구매 거래 번호·상품·시각</td><td>자동 생성</td></tr>
   </table>
   <p>결제 수단 등 결제 정보는 Apple이 처리하며 회사는 받지 않습니다. 앱은 위치, 연락처, 사진, 기기 식별자(IDFA 등)를 수집하지 않고, 광고와 추적을 사용하지 않습니다.</p>
+
+  <h2>1-1. AI 기능과 이용자의 동의</h2>
+  <p>답안 텍스트가 제3자 AI 서비스(제5항)로 전송되므로, 앱은 이용자가 처음 AI 기능을 쓰기 전에 이를 안내하고 <strong>명시적인 동의</strong>를 받습니다. 동의하지 않으면 AI 기능은 꺼져 있고 앱에 들어 있는 문제만 쓸 수 있습니다. 동의는 앱의 설정 → 개인정보에서 언제든 철회할 수 있습니다.</p>
 
   <h2>2. 이용 목적</h2>
   <ul>
@@ -84,12 +87,13 @@
   <p>AI 문제 생성과 채점은 크레딧을 사용하며, 크레딧은 Apple App Store 인앱 구매(소모성 상품)로 충전합니다. 회사는 Apple이 서명한 구매 정보(거래 번호, 상품, 시각)를 확인해 크레딧을 충전하며, 같은 거래로 두 번 충전되지 않도록 거래 번호를 보관합니다. 환불은 <a href="https://reportaproblem.apple.com">Apple</a>을 통해 요청할 수 있습니다.</p>
 
   <h2>7. 보유 및 파기</h2>
-  <p>계정 식별자 기반의 크레딧 잔액과 구매 기록은 서비스를 이용하는 동안 보관하며, 삭제를 요청하면 지체 없이 파기합니다. 하루 이용 횟수 기록은 이용 한도 계산에만 쓰이며 단기간만 보관합니다. 법령에서 보관을 요구하는 정보는 그 기간 동안 보관합니다.</p>
+  <p>계정 식별자 기반의 크레딧 잔액과 이용 기록은 서비스를 이용하는 동안 보관합니다. <strong>계정 삭제는 앱의 설정 → 계정 삭제에서 직접 할 수 있으며</strong>, 삭제하면 계정, 크레딧 잔액, 최근 이용량 기록이 지체 없이 지워집니다(남은 크레딧은 환불되지 않습니다). 구매 기록(거래 번호·상품·시각)은 같은 거래가 다시 충전되는 것을 막고 법령상 보관 의무를 지키기 위해, 계정과의 연결을 끊은 채 필요한 기간 동안 보관합니다. 하루 이용 횟수 기록은 이용 한도 계산에만 쓰이며 단기간만 보관합니다.</p>
 
   <h2>8. 이용자의 권리</h2>
   <ul>
-    <li>열람·정정·삭제·처리 정지를 요청할 수 있습니다. 아래 연락처로 보내주시면 지체 없이 처리합니다.</li>
-    <li>앱의 설정에서 Google 계정 로그아웃을 할 수 있습니다.</li>
+    <li>앱의 설정 → 계정 삭제에서 직접 계정을 삭제할 수 있습니다. 열람·정정·처리 정지 요청은 아래 연락처로 보내주시면 지체 없이 처리합니다.</li>
+    <li>설정 → 개인정보에서 AI 서비스로의 데이터 전송 동의를 언제든 철회할 수 있습니다.</li>
+    <li>로그아웃은 앱의 로그인 정보 영역에서 할 수 있습니다.</li>
     <li>iPhone 설정에서 앱의 마이크·음성 인식 권한을 언제든 끌 수 있습니다. 이 경우 녹음과 채점을 할 수 없습니다.</li>
   </ul>
 
@@ -112,11 +116,14 @@
   <h2>1. Data we collect</h2>
   <table>
     <tr><th>Category</th><th>Data</th><th>How</th></tr>
-    <tr><td>Account</td><td>Authentication ID (UID), email, display name</td><td>Sign in with Google (Firebase Authentication)</td></tr>
+    <tr><td>Account</td><td>Authentication ID (UID), email (a private relay address if you use Apple’s “Hide My Email”), display name</td><td>Sign in with Apple or Google (Firebase Authentication)</td></tr>
     <tr><td>Answers and questions</td><td>The text of what you said (converted from speech), and question content</td><td>Sent automatically when you ask for AI scoring or question generation</td></tr>
     <tr><td>Usage and purchases</td><td>Credit balance, daily call counts, purchase transaction ID, product and time</td><td>Generated automatically</td></tr>
   </table>
   <p>Payment details are handled by Apple; we never receive them. The App does not collect your location, contacts, photos or device identifiers (such as IDFA), and it uses no advertising or tracking.</p>
+
+  <h2>1-1. AI features and your consent</h2>
+  <p>Your answer text is sent to third-party AI services (section 5), so before you first use an AI feature the App explains this and asks for your <strong>explicit consent</strong>. Without consent the AI features stay off and only the built-in questions work. You can withdraw consent at any time in Settings → Privacy.</p>
 
   <h2>2. Purposes</h2>
   <ul>
@@ -145,12 +152,13 @@
   <p>AI question generation and scoring use credits, which you top up with in-app purchases (consumables) through Apple's App Store. We verify the transaction signed by Apple (transaction ID, product, time) before adding credits, and we keep the transaction ID so that one purchase cannot be credited twice. Refunds can be requested from <a href="https://reportaproblem.apple.com">Apple</a>.</p>
 
   <h2>7. Retention</h2>
-  <p>We keep your credit balance and purchase records, which are linked to your account ID, while you use the service, and delete them promptly when you ask. Daily call counts are used only to apply usage limits and are kept for a short time. Information that the law requires us to keep is kept for that period.</p>
+  <p>We keep your credit balance and usage records, which are linked to your account ID, while you use the service. <strong>You can delete your account yourself in the App under Settings → Delete account.</strong> Doing so promptly deletes your account, credit balance and recent usage records (remaining credits are not refunded). Purchase records (transaction ID, product, time) are kept, unlinked from your account, for as long as needed to stop the same purchase being credited twice and to meet legal record-keeping duties. Daily call counts are used only to apply usage limits and are kept for a short time.</p>
 
   <h2>8. Your rights</h2>
   <ul>
-    <li>You can ask to access, correct, delete or restrict the processing of your data. Write to the contact below and we will respond promptly.</li>
-    <li>You can sign out of your Google account in the App's settings.</li>
+    <li>You can delete your account in the App under Settings → Delete account. To ask us to access, correct or restrict the processing of your data, write to the contact below and we will respond promptly.</li>
+    <li>You can withdraw your consent to sending data to AI services at any time in Settings → Privacy.</li>
+    <li>You can sign out in the account area of the App.</li>
     <li>You can turn off microphone and speech-recognition access in iPhone Settings at any time; recording and scoring then stop working.</li>
   </ul>
 
